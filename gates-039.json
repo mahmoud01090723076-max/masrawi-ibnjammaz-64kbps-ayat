@@ -38,24 +38,24 @@
   },
   {
    "key": "039005",
-   "dur": 33.0,
+   "dur": 32.376,
    "words": 23,
-   "spw": 1.435,
-   "ratio": 0.947
+   "spw": 1.408,
+   "ratio": 0.929
   },
   {
    "key": "039006",
-   "dur": 50.12,
+   "dur": 49.125,
    "words": 36,
-   "spw": 1.392,
-   "ratio": 0.918
+   "spw": 1.365,
+   "ratio": 0.9
   },
   {
    "key": "039007",
-   "dur": 43.05,
+   "dur": 44.669,
    "words": 31,
-   "spw": 1.389,
-   "ratio": 0.916
+   "spw": 1.441,
+   "ratio": 0.951
   },
   {
    "key": "039008",
@@ -584,13 +584,13 @@
    "key": "039006",
    "self": 1.0,
    "prev": 0.304,
-   "next": 0.161,
+   "next": 0.194,
    "flag": false
   },
   {
    "key": "039007",
    "self": 0.903,
-   "prev": 0.139,
+   "prev": 0.111,
    "next": 0.176,
    "flag": false
   },
@@ -1099,5 +1099,97 @@
  "cut_db_min": -48.0,
  "holes": [],
  "overlaps": [],
- "pass": true
+ "pass": true,
+ "shifts": [],
+ "shorts": [
+  {
+   "key": "039013",
+   "ratio": 0.639,
+   "recall": 0.889,
+   "charsim": 0.929,
+   "lead_ok": false,
+   "verdict": "short_ok",
+   "iso": [
+    0.78,
+    0.9
+   ],
+   "master_note": "isolated small charsim 0.90"
+  }
+ ],
+ "pagegate": {
+  "median": 0.882,
+  "rows": [
+   {
+    "page": 458,
+    "key": "039001",
+    "recall": 1.0,
+    "charsim": 0.949,
+    "tok_ratio": 1.167
+   },
+   {
+    "page": 459,
+    "key": "039007",
+    "recall": 0.645,
+    "charsim": 0.891,
+    "tok_ratio": 1.0
+   },
+   {
+    "page": 460,
+    "key": "039012",
+    "recall": 1.0,
+    "charsim": 0.936,
+    "tok_ratio": 1.2
+   },
+   {
+    "page": 461,
+    "key": "039023",
+    "recall": 0.882,
+    "charsim": 0.823,
+    "tok_ratio": 1.176
+   },
+   {
+    "page": 462,
+    "key": "039032",
+    "recall": 0.867,
+    "charsim": 0.855,
+    "tok_ratio": 1.0
+   },
+   {
+    "page": 463,
+    "key": "039042",
+    "recall": 0.885,
+    "charsim": 0.936,
+    "tok_ratio": 1.038
+   },
+   {
+    "page": 464,
+    "key": "039048",
+    "recall": 0.909,
+    "charsim": 0.95,
+    "tok_ratio": 0.909
+   },
+   {
+    "page": 465,
+    "key": "039058",
+    "recall": 0.833,
+    "charsim": 0.927,
+    "tok_ratio": 0.917
+   },
+   {
+    "page": 466,
+    "key": "039069",
+    "recall": 0.8,
+    "charsim": 0.857,
+    "tok_ratio": 1.067
+   }
+  ],
+  "flags": []
+ },
+ "blocked": [],
+ "long_ratio_review": [
+  "039063",
+  "039071",
+  "039063"
+ ],
+ "long_ratio_block": []
 }
