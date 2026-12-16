@@ -60,8 +60,11 @@ for key in [k for k in a.keys.split(',') if k]:
     i=idx.get(key)
     if i is None: print(key,'NO_KEY'); continue
     f=files[i]; prev=files[i-1] if i>0 else None; nxt=files[i+1] if i+1<len(files) else None
-    if f['kind']!='ayah' or prev is None or nxt is None: print(key,'NEEDS_NEIGHBOURS'); continue
-    exp1=toks(f.get('expected_align') or f.get('expected') or '')
+    if nxt is None: print(key,'NO_NEXT'); continue
+    if f['kind']=='basmalah':
+        exp1=['بسم','الله','الرحمن','الرحيم']
+    else:
+        exp1=toks(f.get('expected_align') or f.get('expected') or '')
     exp2=toks(nxt.get('expected_align') or nxt.get('expected') or '')
     if not exp1 or not exp2: print(key,'NO_EXP'); continue
     win=[w for w in words if f['start']-2.0<=(w['s']+w['e'])/2<=nxt['end']+2.0]

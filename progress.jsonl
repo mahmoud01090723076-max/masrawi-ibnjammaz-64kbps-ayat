@@ -42,3 +42,8 @@
 {"s": 13, "ev": "verdict", "pass_": true, "cov": 1.0, "blocked": [], "longrev": [], "ts": "05:40:49"}
 {"s": 13, "ev": "pushed", "files": 46, "total": 1761, "remote": "dac3742a", "ts": "05:40:54"}
 {"ev": "round", "n_done": 5, "left": -43.6, "ts": "05:40:54"}
+{"s": 14, "ev": "verdict", "pass_": true, "cov": 0.981, "blocked": [], "longrev": ["014024"], "ts": "05:42:16"}
+{"s": 14, "ev": "pushed", "files": 55, "total": 1814, "remote": "06586b3f", "ts": "05:42:21"}
+{"s": 15, "ev": "verdict", "pass_": false, "cov": 0.96, "blocked": ["sim:015000"], "longrev": ["015001", "015073", "015076", "015092"], "ts": "05:43:23"}
+{"s": 15, "ev": "pushed", "files": 102, "total": 1914, "remote": "3af8511d", "ts": "05:44:24"}
+{"ev": "round", "n_done": 0, "left": 55.3, "ts": "05:44:24"}
