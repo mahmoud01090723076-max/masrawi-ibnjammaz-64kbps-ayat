@@ -6,385 +6,385 @@
  "extra": [],
  "coverage_pct": 1.0,
  "coverage_pass": true,
- "median_spw": 1.276,
+ "median_spw": 1.273,
  "ratios": [
   {
    "key": "034001",
    "dur": 15.83,
    "words": 17,
    "spw": 0.931,
-   "ratio": 0.73
+   "ratio": 0.731
   },
   {
    "key": "034002",
    "dur": 17.05,
    "words": 18,
    "spw": 0.947,
-   "ratio": 0.742
+   "ratio": 0.744
   },
   {
    "key": "034003",
    "dur": 37.09,
    "words": 32,
    "spw": 1.159,
-   "ratio": 0.908
+   "ratio": 0.91
   },
   {
    "key": "034004",
    "dur": 16.85,
    "words": 10,
    "spw": 1.685,
-   "ratio": 1.321
+   "ratio": 1.324
   },
   {
    "key": "034005",
    "dur": 17.11,
    "words": 11,
    "spw": 1.555,
-   "ratio": 1.219
+   "ratio": 1.222
   },
   {
    "key": "034006",
    "dur": 18.13,
    "words": 16,
    "spw": 1.133,
-   "ratio": 0.888
+   "ratio": 0.89
   },
   {
    "key": "034007",
    "dur": 21.46,
    "words": 16,
    "spw": 1.341,
-   "ratio": 1.051
+   "ratio": 1.053
   },
   {
    "key": "034008",
    "dur": 18.555,
    "words": 16,
    "spw": 1.16,
-   "ratio": 0.909
+   "ratio": 0.911
   },
   {
    "key": "034009",
    "dur": 33.115,
    "words": 29,
    "spw": 1.142,
-   "ratio": 0.895
+   "ratio": 0.897
   },
   {
    "key": "034010",
    "dur": 18.28,
    "words": 12,
    "spw": 1.523,
-   "ratio": 1.194
+   "ratio": 1.196
   },
   {
    "key": "034011",
    "dur": 19.84,
    "words": 12,
    "spw": 1.653,
-   "ratio": 1.295
+   "ratio": 1.299
   },
   {
    "key": "034012",
    "dur": 28.79,
    "words": 27,
    "spw": 1.066,
-   "ratio": 0.835
+   "ratio": 0.837
   },
   {
    "key": "034013",
    "dur": 27.405,
    "words": 19,
    "spw": 1.442,
-   "ratio": 1.13
+   "ratio": 1.133
   },
   {
    "key": "034014",
    "dur": 31.645,
    "words": 27,
    "spw": 1.172,
-   "ratio": 0.918
+   "ratio": 0.921
   },
   {
    "key": "034015",
    "dur": 29.39,
    "words": 20,
    "spw": 1.47,
-   "ratio": 1.152
+   "ratio": 1.155
   },
   {
    "key": "034016",
    "dur": 25.875,
    "words": 16,
    "spw": 1.617,
-   "ratio": 1.267
+   "ratio": 1.27
   },
   {
    "key": "034017",
    "dur": 11.67,
    "words": 8,
    "spw": 1.459,
-   "ratio": 1.143
+   "ratio": 1.146
   },
   {
    "key": "034018",
    "dur": 23.295,
    "words": 17,
    "spw": 1.37,
-   "ratio": 1.074
+   "ratio": 1.076
   },
   {
    "key": "034019",
    "dur": 28.86,
    "words": 19,
    "spw": 1.519,
-   "ratio": 1.19
+   "ratio": 1.193
   },
   {
    "key": "034020",
    "dur": 13.48,
    "words": 10,
    "spw": 1.348,
-   "ratio": 1.056
+   "ratio": 1.059
   },
   {
    "key": "034021",
    "dur": 23.715,
    "words": 21,
    "spw": 1.129,
-   "ratio": 0.885
+   "ratio": 0.887
   },
   {
    "key": "034022",
    "dur": 26.745,
    "words": 26,
    "spw": 1.029,
-   "ratio": 0.806
+   "ratio": 0.808
   },
   {
    "key": "034023",
-   "dur": 28.46,
+   "dur": 27.098,
    "words": 22,
-   "spw": 1.294,
-   "ratio": 1.014
+   "spw": 1.232,
+   "ratio": 0.968
   },
   {
    "key": "034024",
-   "dur": 19.565,
+   "dur": 20.805,
    "words": 17,
-   "spw": 1.151,
-   "ratio": 0.902
+   "spw": 1.224,
+   "ratio": 0.962
   },
   {
    "key": "034025",
-   "dur": 10.875,
+   "dur": 10.997,
    "words": 9,
-   "spw": 1.208,
-   "ratio": 0.947
+   "spw": 1.222,
+   "ratio": 0.96
   },
   {
    "key": "034026",
    "dur": 12.56,
    "words": 11,
    "spw": 1.142,
-   "ratio": 0.895
+   "ratio": 0.897
   },
   {
    "key": "034027",
    "dur": 15.02,
    "words": 12,
    "spw": 1.252,
-   "ratio": 0.981
+   "ratio": 0.984
   },
   {
    "key": "034028",
    "dur": 17.89,
    "words": 12,
    "spw": 1.491,
-   "ratio": 1.168
+   "ratio": 1.171
   },
   {
    "key": "034029",
    "dur": 10.61,
    "words": 7,
    "spw": 1.516,
-   "ratio": 1.188
+   "ratio": 1.191
   },
   {
    "key": "034030",
    "dur": 10.65,
    "words": 10,
    "spw": 1.065,
-   "ratio": 0.835
+   "ratio": 0.837
   },
   {
    "key": "034031",
    "dur": 38.38,
    "words": 32,
    "spw": 1.199,
-   "ratio": 0.94
+   "ratio": 0.942
   },
   {
    "key": "034032",
    "dur": 19.095,
    "words": 15,
    "spw": 1.273,
-   "ratio": 0.998
+   "ratio": 1.0
   },
   {
    "key": "034033",
    "dur": 41.205,
    "words": 34,
    "spw": 1.212,
-   "ratio": 0.95
+   "ratio": 0.952
   },
   {
    "key": "034034",
    "dur": 17.87,
    "words": 14,
    "spw": 1.276,
-   "ratio": 1.0
+   "ratio": 1.002
   },
   {
    "key": "034035",
    "dur": 11.45,
    "words": 8,
    "spw": 1.431,
-   "ratio": 1.121
+   "ratio": 1.124
   },
   {
    "key": "034036",
    "dur": 14.68,
    "words": 13,
    "spw": 1.129,
-   "ratio": 0.885
+   "ratio": 0.887
   },
   {
    "key": "034037",
    "dur": 37.64,
    "words": 23,
    "spw": 1.637,
-   "ratio": 1.283
+   "ratio": 1.286
   },
   {
    "key": "034038",
    "dur": 13.43,
    "words": 9,
    "spw": 1.492,
-   "ratio": 1.169
+   "ratio": 1.172
   },
   {
    "key": "034039",
    "dur": 23.14,
    "words": 20,
    "spw": 1.157,
-   "ratio": 0.907
+   "ratio": 0.909
   },
   {
    "key": "034040",
    "dur": 17.2,
    "words": 10,
    "spw": 1.72,
-   "ratio": 1.348
+   "ratio": 1.351
   },
   {
    "key": "034041",
    "dur": 17.62,
    "words": 13,
    "spw": 1.355,
-   "ratio": 1.062
+   "ratio": 1.064
   },
   {
    "key": "034042",
    "dur": 23.4,
    "words": 18,
    "spw": 1.3,
-   "ratio": 1.019
+   "ratio": 1.021
   },
   {
    "key": "034043",
    "dur": 43.175,
    "words": 34,
    "spw": 1.27,
-   "ratio": 0.995
+   "ratio": 0.998
   },
   {
    "key": "034044",
    "dur": 14.135,
    "words": 11,
    "spw": 1.285,
-   "ratio": 1.007
+   "ratio": 1.009
   },
   {
    "key": "034045",
    "dur": 19.71,
    "words": 14,
    "spw": 1.408,
-   "ratio": 1.103
+   "ratio": 1.106
   },
   {
    "key": "034046",
    "dur": 29.22,
    "words": 24,
    "spw": 1.218,
-   "ratio": 0.955
+   "ratio": 0.957
   },
   {
    "key": "034047",
    "dur": 16.79,
    "words": 17,
    "spw": 0.988,
-   "ratio": 0.774
+   "ratio": 0.776
   },
   {
    "key": "034048",
    "dur": 8.33,
    "words": 7,
    "spw": 1.19,
-   "ratio": 0.933
+   "ratio": 0.935
   },
   {
    "key": "034049",
    "dur": 11.06,
    "words": 8,
    "spw": 1.383,
-   "ratio": 1.084
+   "ratio": 1.086
   },
   {
    "key": "034050",
    "dur": 16.21,
    "words": 16,
    "spw": 1.013,
-   "ratio": 0.794
+   "ratio": 0.796
   },
   {
    "key": "034051",
    "dur": 10.2,
    "words": 10,
    "spw": 1.02,
-   "ratio": 0.799
+   "ratio": 0.801
   },
   {
    "key": "034052",
    "dur": 11.33,
    "words": 9,
    "spw": 1.259,
-   "ratio": 0.987
+   "ratio": 0.989
   },
   {
    "key": "034053",
    "dur": 13.13,
    "words": 10,
    "spw": 1.313,
-   "ratio": 1.029
+   "ratio": 1.031
   },
   {
    "key": "034054",
    "dur": 19.485,
    "words": 15,
    "spw": 1.299,
-   "ratio": 1.018
+   "ratio": 1.02
   }
  ],
  "coverage_exceptions": [],
@@ -561,14 +561,14 @@
   },
   {
    "key": "034024",
-   "self": 0.872,
+   "self": 0.891,
    "prev": 0.182,
    "next": 0.111,
    "flag": false
   },
   {
    "key": "034025",
-   "self": 0.812,
+   "self": 0.817,
    "prev": 0.059,
    "next": 0.091,
    "flag": false
@@ -782,7 +782,7 @@
  "bad_size": [],
  "span": 1122.165,
  "dur_sum": 1122.165,
- "span_diff": 0.0,
+ "span_diff": -0.0,
  "span_tol": 1.45,
  "span_pass": true,
  "page_gaps": [
@@ -830,8 +830,8 @@
     "page": 431,
     "key": "034024",
     "recall": 0.647,
-    "charsim": 0.872,
-    "tok_ratio": 0.941
+    "charsim": 0.876,
+    "tok_ratio": 1.059
    },
    {
     "page": 432,
