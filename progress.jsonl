@@ -406,3 +406,14 @@
 {"s": 55, "ev": "pushed", "files": 81, "total": 6348, "remote": "9f5f2664", "ts": "08:04:07"}
 {"ev": "round", "n_done": 1, "left": 57.0, "ts": "08:04:07"}
 {"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:04:22"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:04:41"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:04:56"}
+{"ev": "round", "n_done": 0, "left": 799.9, "ts": "08:05:12"}
+{"ev": "round", "n_done": 0, "left": 799.9, "ts": "08:05:28"}
+{"ev": "round", "n_done": 0, "left": 799.9, "ts": "08:05:43"}
+{"ev": "round", "n_done": 0, "left": 799.9, "ts": "08:05:59"}
+{"ev": "round", "n_done": 0, "left": 799.6, "ts": "08:06:15"}
+{"ev": "round", "n_done": 0, "left": 799.9, "ts": "08:06:31"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:06:46"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:07:01"}
+{"ev": "round", "n_done": 0, "left": 799.9, "ts": "08:07:14"}
