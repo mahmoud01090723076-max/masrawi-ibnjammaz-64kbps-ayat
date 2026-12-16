@@ -87,38 +87,38 @@
   },
   {
    "key": "004012",
-   "dur": 105.765,
+   "dur": 105.874,
    "words": 88,
-   "spw": 1.202,
-   "ratio": 0.855
+   "spw": 1.203,
+   "ratio": 0.856
   },
   {
    "key": "004013",
-   "dur": 24.7,
+   "dur": 24.591,
    "words": 18,
-   "spw": 1.372,
-   "ratio": 0.976
+   "spw": 1.366,
+   "ratio": 0.972
   },
   {
    "key": "004014",
-   "dur": 19.43,
+   "dur": 18.793,
    "words": 13,
-   "spw": 1.495,
-   "ratio": 1.063
+   "spw": 1.446,
+   "ratio": 1.028
   },
   {
    "key": "004015",
-   "dur": 32.42,
+   "dur": 32.745,
    "words": 22,
-   "spw": 1.474,
-   "ratio": 1.048
+   "spw": 1.488,
+   "ratio": 1.058
   },
   {
    "key": "004016",
-   "dur": 20.795,
+   "dur": 21.107,
    "words": 14,
-   "spw": 1.485,
-   "ratio": 1.056
+   "spw": 1.508,
+   "ratio": 1.073
   },
   {
    "key": "004017",
@@ -2444,7 +2444,7 @@
   },
   {
    "key": "004171",
-   "self": 0.906,
+   "self": 0.917,
    "prev": 0.739,
    "next": 0.389,
    "flag": false
@@ -2490,7 +2490,7 @@
  "bad_size": [],
  "span": 5364.25,
  "dur_sum": 5364.25,
- "span_diff": -0.0,
+ "span_diff": 0.0,
  "span_tol": 4.622,
  "span_pass": true,
  "page_gaps": [
@@ -2508,7 +2508,10 @@
   "004143"
  ],
  "cut_db_min": -180.0,
+ "holes": [],
+ "overlaps": [],
  "pass": true,
+ "shifts": [],
  "shorts": [],
  "pagegate": {
   "median": 0.842,
@@ -2517,174 +2520,203 @@
     "page": 77,
     "key": "004001",
     "recall": 0.857,
+    "charsim": 0.91,
     "tok_ratio": 1.036
    },
    {
     "page": 78,
     "key": "004007",
     "recall": 1.0,
+    "charsim": 0.917,
     "tok_ratio": 1.158
    },
    {
     "page": 79,
     "key": "004012",
     "recall": 0.727,
+    "charsim": 0.87,
     "tok_ratio": 1.023
    },
    {
     "page": 80,
     "key": "004015",
     "recall": 0.864,
+    "charsim": 0.888,
     "tok_ratio": 1.0
    },
    {
     "page": 81,
     "key": "004021",
     "recall": 0.909,
+    "charsim": 0.938,
     "tok_ratio": 1.0
    },
    {
     "page": 82,
     "key": "004024",
     "recall": 0.857,
+    "charsim": 0.91,
     "tok_ratio": 0.952
    },
    {
     "page": 83,
     "key": "004027",
     "recall": 0.923,
+    "charsim": 0.966,
     "tok_ratio": 0.923
    },
    {
     "page": 84,
     "key": "004034",
     "recall": 0.825,
+    "charsim": 0.856,
     "tok_ratio": 1.0
    },
    {
     "page": 85,
     "key": "004039",
     "recall": 0.933,
+    "charsim": 0.985,
     "tok_ratio": 1.067
    },
    {
     "page": 86,
     "key": "004045",
     "recall": 0.778,
+    "charsim": 0.918,
     "tok_ratio": 1.222
    },
    {
     "page": 87,
     "key": "004052",
     "recall": 0.818,
+    "charsim": 0.909,
     "tok_ratio": 1.091
    },
    {
     "page": 88,
     "key": "004061",
     "recall": 1.0,
+    "charsim": 0.937,
     "tok_ratio": 1.0
    },
    {
     "page": 89,
     "key": "004067",
     "recall": 0.833,
+    "charsim": 0.906,
     "tok_ratio": 1.167
    },
    {
     "page": 90,
     "key": "004076",
     "recall": 1.0,
+    "charsim": 0.936,
     "tok_ratio": 1.05
    },
    {
     "page": 91,
     "key": "004080",
     "recall": 0.667,
+    "charsim": 0.833,
     "tok_ratio": 1.167
    },
    {
     "page": 92,
     "key": "004088",
     "recall": 0.909,
+    "charsim": 0.943,
     "tok_ratio": 1.091
    },
    {
     "page": 93,
     "key": "004093",
     "recall": 0.75,
+    "charsim": 0.857,
     "tok_ratio": 1.125
    },
    {
     "page": 94,
     "key": "004096",
     "recall": 0.625,
+    "charsim": 0.883,
     "tok_ratio": 1.25
    },
    {
     "page": 95,
     "key": "004103",
     "recall": 0.75,
+    "charsim": 0.833,
     "tok_ratio": 1.1
    },
    {
     "page": 96,
     "key": "004106",
     "recall": 0.857,
+    "charsim": 0.839,
     "tok_ratio": 1.143
    },
    {
     "page": 97,
     "key": "004115",
     "recall": 0.65,
+    "charsim": 0.877,
     "tok_ratio": 1.0
    },
    {
     "page": 98,
     "key": "004123",
     "recall": 0.95,
+    "charsim": 0.971,
     "tok_ratio": 1.0
    },
    {
     "page": 99,
     "key": "004129",
     "recall": 0.773,
+    "charsim": 0.863,
     "tok_ratio": 1.045
    },
    {
     "page": 100,
     "key": "004135",
     "recall": 0.784,
+    "charsim": 0.916,
     "tok_ratio": 1.0
    },
    {
     "page": 101,
     "key": "004142",
     "recall": 0.842,
+    "charsim": 0.874,
     "tok_ratio": 0.947
    },
    {
     "page": 102,
     "key": "004149",
     "recall": 0.929,
+    "charsim": 0.907,
     "tok_ratio": 1.071
    },
    {
     "page": 103,
     "key": "004156",
     "recall": 0.833,
+    "charsim": 0.933,
     "tok_ratio": 1.167
    },
    {
     "page": 104,
     "key": "004164",
     "recall": 0.929,
+    "charsim": 0.922,
     "tok_ratio": 1.0
    },
    {
     "page": 105,
     "key": "004171",
     "recall": 0.717,
+    "charsim": 0.917,
     "tok_ratio": 1.075
    }
   ],
@@ -2695,5 +2727,6 @@
   "004023",
   "004044",
   "004068"
- ]
+ ],
+ "long_ratio_block": []
 }
