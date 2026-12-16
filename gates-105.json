@@ -1,0 +1,135 @@
+{
+ "surah": 105,
+ "n_files": 6,
+ "expected_keys": 6,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 1.0,
+ "coverage_pass": true,
+ "median_spw": 1.146,
+ "ratios": [
+  {
+   "key": "105001",
+   "dur": 7.01,
+   "words": 7,
+   "spw": 1.001,
+   "ratio": 0.873
+  },
+  {
+   "key": "105002",
+   "dur": 5.73,
+   "words": 5,
+   "spw": 1.146,
+   "ratio": 1.0
+  },
+  {
+   "key": "105003",
+   "dur": 5.75,
+   "words": 4,
+   "spw": 1.438,
+   "ratio": 1.255
+  },
+  {
+   "key": "105004",
+   "dur": 6.78,
+   "words": 4,
+   "spw": 1.695,
+   "ratio": 1.479
+  },
+  {
+   "key": "105005",
+   "dur": 2.545,
+   "words": 3,
+   "spw": 0.848,
+   "ratio": 0.74
+  }
+ ],
+ "coverage_exceptions": [],
+ "coverage_n": 5,
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "105000",
+   "self": 0.889,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "105001",
+   "self": 0.92,
+   "prev": 0.0,
+   "next": 0.4,
+   "flag": false
+  },
+  {
+   "key": "105002",
+   "self": 1.0,
+   "prev": 0.429,
+   "next": 0.25,
+   "flag": false
+  },
+  {
+   "key": "105003",
+   "self": 1.0,
+   "prev": 0.2,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "105004",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "105005",
+   "self": 0.667,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "low_coverage": [],
+ "bad_size": [],
+ "span": 32.505,
+ "dur_sum": 32.505,
+ "span_diff": -0.0,
+ "span_tol": 0.176,
+ "span_pass": true,
+ "page_gaps": [
+  {
+   "page": 601,
+   "span": 112.118,
+   "covered": 32.505,
+   "uncovered": 79.613
+  }
+ ],
+ "page_tiling_n": 3,
+ "cut_db_max": -25.3,
+ "bad_cuts": [],
+ "cut_db_min": -48.1,
+ "holes": [],
+ "overlaps": [],
+ "pass": true,
+ "shifts": [],
+ "shorts": [],
+ "pagegate": {
+  "median": 0.857,
+  "rows": [
+   {
+    "page": 601,
+    "key": "105001",
+    "recall": 0.857,
+    "charsim": 0.906,
+    "tok_ratio": 1.0
+   }
+  ],
+  "flags": []
+ },
+ "blocked": [],
+ "long_ratio_review": [],
+ "long_ratio_block": []
+}
