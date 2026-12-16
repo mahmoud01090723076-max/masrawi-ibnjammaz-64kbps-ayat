@@ -6,7 +6,7 @@ that actually matches the ayah's text, and re-encodes the affected files.
 
 Usage: localfix.py --manifest M --keys 005083,005077 [--prefix jammaz]
 """
-import argparse, json, os, sys
+import argparse, difflib, json, os, sys
 import numpy as np
 sys.path.insert(0,'/downloads/pipe')
 from qdata import Quran, norm_ar
@@ -16,7 +16,7 @@ q=Quran()
 ap=argparse.ArgumentParser()
 ap.add_argument('--manifest',required=True); ap.add_argument('--keys',required=True)
 ap.add_argument('--prefix',default='jammaz'); ap.add_argument('--page-dir',default='/downloads/jp')
-ap.add_argument('--asr-dir',default='/tmp'); ap.add_argument('--force-start',type=float,default=None)
+ap.add_argument('--asr-dir',default='/tmp'); ap.add_argument('--force-start',type=float,default=None); ap.add_argument('--auto-lead',action='store_true')
 a=ap.parse_args()
 man=json.load(open(a.manifest)); s=man['surah']; outdir=os.path.dirname(a.manifest)
 files=man['files']; idx={f['key']:i for i,f in enumerate(files)}
@@ -68,6 +68,35 @@ for key in [k for k in a.keys.split(',') if k]:
     exp2=toks(nxt.get('expected_align') or nxt.get('expected') or '')
     if not exp1 or not exp2: print(key,'NO_EXP'); continue
     win=[w for w in words if f['start']-2.0<=(w['s']+w['e'])/2<=nxt['end']+2.0]
+    if a.auto_lead:
+        # the first word of the ayah is heard before the cut: start at the pause before it
+        pre=[w for w in words if f['start']-4.5<=(w['s']+w['e'])/2<f['start']-0.3]
+        cand=[]
+        if len(exp1)>=2 and pre:
+            joined=''.join(w['n'] for w in pre); target=exp1[0]+exp1[1]
+            pos=joined.find(target); hit=pos if pos>=0 else None
+            if hit is None:
+                best=0.0
+                for k0 in range(0,max(1,len(joined)-len(target)+2)):
+                    r=difflib.SequenceMatcher(None,target,joined[k0:k0+len(target)],autojunk=False).ratio()
+                    if r>best: best=r; hit=k0 if r>=0.8 else None
+            if hit is not None:
+                acc=0
+                for w in pre:
+                    if acc<=hit<acc+len(w['n']): cand.append(w); break
+                    acc+=len(w['n'])
+        if not cand:
+            cand=[w for w in pre if difflib.SequenceMatcher(None,exp1[0],w['n'],autojunk=False).ratio()>=0.7]
+        if not cand and len(exp1[0])>=2:
+            cand=[w for w in pre if w['n'].startswith(exp1[0][:2])]
+        if cand:
+            w0=cand[-1]
+            before=[w for w in words if (w['s']+w['e'])/2 < w0['s']-0.05]
+            t_a=before[-1]['e'] if before else max(0.0,w0['s']-0.4)
+            a.force_start=(t_a+w0['s'])/2.0
+            print('%s auto-lead: first word %r at %.2f -> start %.2f'%(key,exp1[0],w0['s'],a.force_start))
+        else:
+            print('%s auto-lead: first word not found before the cut'%key)
     if not win: print(key,'NO_WINDOW'); continue
     exp=exp1+exp2
     pairs=align(exp,[w['n'] for w in win])
