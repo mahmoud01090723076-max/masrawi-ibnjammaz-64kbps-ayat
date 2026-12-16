@@ -1,0 +1,143 @@
+{
+ "surah": 113,
+ "n_files": 6,
+ "expected_keys": 6,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 0.8,
+ "coverage_pass": false,
+ "median_spw": 1.0,
+ "ratios": [
+  {
+   "key": "113001",
+   "dur": 2.5,
+   "words": 4,
+   "spw": 0.625,
+   "ratio": 0.625
+  },
+  {
+   "key": "113002",
+   "dur": 3.86,
+   "words": 4,
+   "spw": 0.965,
+   "ratio": 0.965
+  },
+  {
+   "key": "113003",
+   "dur": 5.0,
+   "words": 5,
+   "spw": 1.0,
+   "ratio": 1.0
+  },
+  {
+   "key": "113004",
+   "dur": 5.38,
+   "words": 5,
+   "spw": 1.076,
+   "ratio": 1.076
+  },
+  {
+   "key": "113005",
+   "dur": 6.34,
+   "words": 5,
+   "spw": 1.268,
+   "ratio": 1.268
+  }
+ ],
+ "coverage_exceptions": [],
+ "coverage_n": 5,
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "113000",
+   "self": 0.927,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "113001",
+   "self": 0.75,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "113002",
+   "self": 0.889,
+   "prev": 0.0,
+   "next": 0.2,
+   "flag": false
+  },
+  {
+   "key": "113003",
+   "self": 0.8,
+   "prev": 0.25,
+   "next": 0.2,
+   "flag": false
+  },
+  {
+   "key": "113004",
+   "self": 0.71,
+   "prev": 0.2,
+   "next": 0.2,
+   "flag": false
+  },
+  {
+   "key": "113005",
+   "self": 0.8,
+   "prev": 0.2,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "low_coverage": [],
+ "bad_size": [],
+ "span": 28.1,
+ "dur_sum": 28.1,
+ "span_diff": -0.0,
+ "span_tol": 0.176,
+ "span_pass": true,
+ "page_gaps": [],
+ "page_tiling_n": 2,
+ "cut_db_max": -23.8,
+ "bad_cuts": [],
+ "cut_db_min": -51.8,
+ "holes": [],
+ "overlaps": [],
+ "pass": true,
+ "shifts": [
+  [
+   "tail",
+   "113004"
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "113001",
+   "ratio": 0.625,
+   "recall": 0.5,
+   "charsim": 0.72,
+   "lead_ok": false,
+   "verdict": "short_ok",
+   "master_note": "first word not before the cut"
+  }
+ ],
+ "pagegate": {
+  "median": 0.5,
+  "rows": [
+   {
+    "page": 604,
+    "key": "113001",
+    "recall": 0.5,
+    "charsim": 0.72,
+    "tok_ratio": 0.75
+   }
+  ],
+  "flags": []
+ },
+ "blocked": [],
+ "long_ratio_review": [],
+ "long_ratio_block": []
+}

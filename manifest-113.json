@@ -1,0 +1,145 @@
+{
+ "surah": 113,
+ "pages": [
+  603,
+  604
+ ],
+ "total_audio": 186.64,
+ "repaired": [],
+ "page_spans": {
+  "603": [
+   0.0,
+   99.213
+  ],
+  "604": [
+   99.213,
+   186.645
+  ]
+ },
+ "page_overlaps": {},
+ "widened": [],
+ "files": [
+  {
+   "key": "113000",
+   "kind": "basmalah",
+   "start": 119.21,
+   "end": 124.23,
+   "dur": 5.02,
+   "lufs": -18.98,
+   "tp": -11.12,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 41004,
+   "cut_db_start": -41.0,
+   "cut_db_end": -51.8,
+   "asr_coverage": null,
+   "asr": "بسم الله الرحمن الرحيم كل"
+  },
+  {
+   "key": "113001",
+   "kind": "ayah",
+   "start": 124.23,
+   "end": 126.73,
+   "dur": 2.5,
+   "lufs": -19.03,
+   "tp": -10.19,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 20733,
+   "cut_db_start": -51.8,
+   "cut_db_end": -26.1,
+   "asr_coverage": [
+    3,
+    4
+   ],
+   "asr": "عود برب الفلب",
+   "expected": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ"
+  },
+  {
+   "key": "113002",
+   "kind": "ayah",
+   "start": 126.73,
+   "end": 130.59,
+   "dur": 3.86,
+   "lufs": -19.0,
+   "tp": -10.99,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 31599,
+   "cut_db_start": -26.1,
+   "cut_db_end": -23.8,
+   "asr_coverage": [
+    3,
+    4
+   ],
+   "asr": "من شل ما خلق",
+   "expected": "مِن شَرِّ مَا خَلَقَ"
+  },
+  {
+   "key": "113003",
+   "kind": "ayah",
+   "start": 130.59,
+   "end": 135.59,
+   "dur": 5.0,
+   "lufs": -18.99,
+   "tp": -11.52,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 40795,
+   "cut_db_start": -23.8,
+   "cut_db_end": -26.1,
+   "asr_coverage": [
+    3,
+    5
+   ],
+   "asr": "ومن شل غاصف اذا وقب",
+   "expected": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+  },
+  {
+   "key": "113004",
+   "kind": "ayah",
+   "start": 135.59,
+   "end": 140.97,
+   "dur": 5.38,
+   "lufs": -18.99,
+   "tp": -10.4,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 43720,
+   "cut_db_start": -26.1,
+   "cut_db_end": -25.9,
+   "asr_coverage": [
+    4,
+    5
+   ],
+   "asr": "ومن شل نفاثات في العقد",
+   "expected": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ"
+  },
+  {
+   "key": "113005",
+   "kind": "ayah",
+   "start": 140.97,
+   "end": 147.31,
+   "dur": 6.34,
+   "lufs": -19.01,
+   "tp": -10.73,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 51453,
+   "cut_db_start": -25.9,
+   "cut_db_end": -35.4,
+   "asr_coverage": [
+    4,
+    5
+   ],
+   "asr": "ومن شل حاسد اذا حسد",
+   "expected": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+  }
+ ]
+}
