@@ -11,7 +11,7 @@ sys.path.insert(0, "/downloads/pipe")
 from qdata import Quran, norm_ar, is_basmalah
 
 SR = 22050
-MODEL_DIR = "/tmp/models"
+MODEL_DIR = "/downloads/models"
 _ASR = None
 
 

@@ -68,7 +68,18 @@ if g.get('bad_levels'): blocked += ['lvl:'+k for k in g['bad_levels']]
 if g.get('bad_size'): blocked += ['size:'+k for k in g['bad_size']]
 if not g.get('span_pass'): blocked.append('span')
 blocked += ['short:'+x['key'] for x in shorts if x['verdict']=='block']
-blocked += ['page:'+x['key'] for x in flags]
+# a page-gate flag is a defect only if the master window confirms the first two
+# words of the ayah are heard before the cut (parent's rule)
+confirmed=[]
+if flags:
+    keys=','.join(x['key'] for x in flags)
+    r=subprocess.run(['python3','/downloads/pipe/vwin2.py','--manifest',a.manifest,'--keys',keys],
+                     capture_output=True,text=True)
+    for line in (r.stdout or '').splitlines():
+        parts=line.split()
+        if len(parts)>=2 and parts[1]=='DEFECT': confirmed.append(parts[0])
+for x in flags: x['window_confirmed']= x['key'] in confirmed
+blocked += ['page:'+k for k in confirmed]
 g['shorts']=shorts; g['pagegate']={'median':med,'rows':pg,'flags':flags}
 g['blocked']=blocked
 g['long_ratio_review']=[r['key'] for r in g['ratios'] if r['ratio']>1.55]
