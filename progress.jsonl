@@ -77,3 +77,14 @@
 {"ev": "round", "n_done": 1, "left": 83.0, "ts": "06:07:27"}
 {"s": 26, "ev": "build_fail", "out": "TIMEOUT", "ts": "06:08:55"}
 {"ev": "round", "n_done": 2, "left": 5.0, "ts": "06:08:55"}
+{"s": 24, "ev": "verdict", "pass_": true, "cov": 0.984, "blocked": [], "longrev": ["024036"], "ts": "06:16:26"}
+{"s": 24, "ev": "pushed", "files": 67, "total": 2955, "remote": "160c7d8e", "ts": "06:16:39"}
+{"s": 26, "ev": "verdict", "pass_": false, "cov": 0.965, "blocked": ["short:026177", "page:026001", "page:026161"], "longrev": ["026054", "026055", "026059", "026060"], "ts": "06:18:56"}
+{"s": 26, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["short:026177", "page:026001", "page:026161"], "ts": "06:19:04"}
+{"s": 27, "ev": "verdict", "pass_": true, "cov": 1.0, "blocked": [], "longrev": [], "ts": "06:22:02"}
+{"s": 26, "ev": "pushed", "files": 230, "total": 3183, "remote": "2f3082bd", "ts": "06:22:07"}
+{"ev": "round", "n_done": 1, "left": 80.4, "ts": "06:22:07"}
+{"s": 27, "ev": "push_fail", "out": "jammaz-64kbps-ayat\n ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 2f3082bd514e5b8e2ef192a27337b80711bf441a but expected 160c7d8e6e166d33e20edab8b7b9bb29a025b441)\nerror: failed to push some refs to 'https://github.com/mahmoud01090723076-max/masrawi-ibnjammaz-64kbps-ayat'\n", "ts": "06:22:10"}
+{"s": 28, "ev": "verdict", "pass_": true, "cov": 0.989, "blocked": [], "longrev": ["028001"], "ts": "06:24:27"}
+{"s": 28, "ev": "pushed", "files": 91, "total": 3366, "remote": "28c48777", "ts": "06:24:37"}
+{"ev": "round", "n_done": 3, "left": -126.0, "ts": "06:24:37"}

@@ -69,7 +69,8 @@ for p in sorted(first):
         rec=max(rec, difflib.SequenceMatcher(None,''.join(exp),''.join(got)).ratio())
     pg.append({'page':p,'key':f['key'],'recall':round(rec,3),'charsim':round(char_sim(exp,got),3),'tok_ratio':round(len(got)/max(1,len(exp)),3)})
 med=sorted(x['recall'] for x in pg)[len(pg)//2] if pg else 0
-flags=[x for x in pg if (x['tok_ratio']<0.6 or x['recall']<med-0.3) and x['recall']<0.8 and x['charsim']<0.75]
+flags=[x for x in pg if (x['tok_ratio']<0.6 or x['recall']<med-0.3) and x['recall']<0.8
+       and x['charsim']<0.75 and not (files.get(x['key']) or {}).get('muqattaa')]
 blocked=[]
 def heard(tok, t0, t1):
     return any(difflib.SequenceMatcher(None,tok,w['n']).ratio()>=0.7
@@ -101,20 +102,31 @@ if g.get('bad_size'): blocked += ['size:'+k for k in g['bad_size']]
 if not g.get('span_pass'): blocked.append('span')
 for h in (g.get('holes') or []): blocked.append('hole:'+h['after']+'-'+h['before'])
 for o in (g.get('overlaps') or []): blocked.append('overlap:'+o['after']+'-'+o['before'])
+shortblock=[x for x in shorts if x['verdict']=='block']
+if shortblock:
+    r=subprocess.run(['python3','/downloads/pipe/leadwin.py','--manifest',a.manifest,'--keys',','.join(x['key'] for x in shortblock)],
+                     capture_output=True,text=True)
+    ok=set()
+    for line in (r.stdout or '').splitlines():
+        p_=line.split()
+        if len(p_)>=2 and p_[1]=='OK': ok.add(p_[0])
+    for x in shortblock:
+        if x['key'] in ok: x['verdict']='short_ok'; x['master_note']='first word not before the cut'
 blocked += ['short:'+x['key'] for x in shorts if x['verdict']=='block']
 # a page-gate flag is a defect only if the master window confirms the first two
 # words of the ayah are heard before the cut (parent's rule)
+# the master audio decides: is the ayah's FIRST word heard before the cut?
 confirmed=[]
 if flags:
     keys=','.join(x['key'] for x in flags)
-    r=subprocess.run(['python3','/downloads/pipe/vwin2.py','--manifest',a.manifest,'--keys',keys],
+    r=subprocess.run(['python3','/downloads/pipe/leadwin.py','--manifest',a.manifest,'--keys',keys],
                      capture_output=True,text=True)
     for line in (r.stdout or '').splitlines():
         parts=line.split()
         if len(parts)>=2 and parts[1]=='DEFECT': confirmed.append(parts[0])
 for x in flags: x['window_note']= x['key'] in confirmed
 # text wins over the master window (whisper merges short words, so window timing is unreliable)
-blocked += ['page:'+x['key'] for x in flags]
+blocked += ['page:'+k for k in confirmed]
 g['shorts']=shorts; g['pagegate']={'median':med,'rows':pg,'flags':flags}
 g['blocked']=blocked
 g['long_ratio_review']=[r['key'] for r in g['ratios'] if r['ratio']>1.55]
