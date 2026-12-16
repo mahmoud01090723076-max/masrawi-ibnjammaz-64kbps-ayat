@@ -45,17 +45,17 @@
   },
   {
    "key": "011006",
-   "dur": 20.82,
+   "dur": 20.574,
    "words": 16,
-   "spw": 1.301,
-   "ratio": 1.037
+   "spw": 1.286,
+   "ratio": 1.025
   },
   {
    "key": "011007",
-   "dur": 32.95,
+   "dur": 33.196,
    "words": 31,
-   "spw": 1.063,
-   "ratio": 0.847
+   "spw": 1.071,
+   "ratio": 0.853
   },
   {
    "key": "011008",
@@ -1769,7 +1769,10 @@
  "cut_db_max": -15.1,
  "bad_cuts": [],
  "cut_db_min": -180.0,
+ "holes": [],
+ "overlaps": [],
  "pass": true,
+ "shifts": [],
  "shorts": [],
  "pagegate": {
   "median": 0.778,
@@ -1785,8 +1788,8 @@
     "page": 222,
     "key": "011006",
     "recall": 0.75,
-    "charsim": 0.877,
-    "tok_ratio": 0.938
+    "charsim": 0.898,
+    "tok_ratio": 0.875
    },
    {
     "page": 223,
@@ -1885,5 +1888,6 @@
  "blocked": [],
  "long_ratio_review": [
   "011082"
- ]
+ ],
+ "long_ratio_block": []
 }
