@@ -1,0 +1,284 @@
+{
+ "surah": 91,
+ "n_files": 16,
+ "expected_keys": 16,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 0.933,
+ "coverage_pass": true,
+ "median_spw": 1.532,
+ "ratios": [
+  {
+   "key": "091001",
+   "dur": 3.385,
+   "words": 2,
+   "spw": 1.692,
+   "ratio": 1.104
+  },
+  {
+   "key": "091002",
+   "dur": 4.32,
+   "words": 3,
+   "spw": 1.44,
+   "ratio": 0.94
+  },
+  {
+   "key": "091003",
+   "dur": 4.95,
+   "words": 3,
+   "spw": 1.65,
+   "ratio": 1.077
+  },
+  {
+   "key": "091004",
+   "dur": 4.19,
+   "words": 3,
+   "spw": 1.397,
+   "ratio": 0.912
+  },
+  {
+   "key": "091005",
+   "dur": 4.595,
+   "words": 3,
+   "spw": 1.532,
+   "ratio": 1.0
+  },
+  {
+   "key": "091006",
+   "dur": 2.7,
+   "words": 3,
+   "spw": 0.9,
+   "ratio": 0.587
+  },
+  {
+   "key": "091007",
+   "dur": 5.145,
+   "words": 3,
+   "spw": 1.715,
+   "ratio": 1.119
+  },
+  {
+   "key": "091008",
+   "dur": 5.94,
+   "words": 3,
+   "spw": 1.98,
+   "ratio": 1.292
+  },
+  {
+   "key": "091009",
+   "dur": 4.69,
+   "words": 4,
+   "spw": 1.173,
+   "ratio": 0.766
+  },
+  {
+   "key": "091010",
+   "dur": 4.24,
+   "words": 4,
+   "spw": 1.06,
+   "ratio": 0.692
+  },
+  {
+   "key": "091011",
+   "dur": 5.42,
+   "words": 3,
+   "spw": 1.807,
+   "ratio": 1.18
+  },
+  {
+   "key": "091012",
+   "dur": 5.52,
+   "words": 3,
+   "spw": 1.84,
+   "ratio": 1.201
+  },
+  {
+   "key": "091013",
+   "dur": 8.35,
+   "words": 7,
+   "spw": 1.193,
+   "ratio": 0.779
+  },
+  {
+   "key": "091014",
+   "dur": 13.52,
+   "words": 7,
+   "spw": 1.931,
+   "ratio": 1.26
+  },
+  {
+   "key": "091015",
+   "dur": 4.4,
+   "words": 3,
+   "spw": 1.467,
+   "ratio": 0.958
+  }
+ ],
+ "coverage_exceptions": [],
+ "coverage_n": 15,
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "091000",
+   "self": 0.889,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "091001",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "091002",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 1.0,
+   "flag": false
+  },
+  {
+   "key": "091003",
+   "self": 1.0,
+   "prev": 1.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "091004",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "091005",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.667,
+   "flag": false
+  },
+  {
+   "key": "091006",
+   "self": 1.0,
+   "prev": 0.667,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "091007",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "091008",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "091009",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.5,
+   "flag": false
+  },
+  {
+   "key": "091010",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "091011",
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "091012",
+   "self": 0.833,
+   "prev": 0.333,
+   "next": 0.143,
+   "flag": false
+  },
+  {
+   "key": "091013",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "091014",
+   "self": 0.857,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "091015",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "low_coverage": [],
+ "bad_size": [],
+ "span": 85.817,
+ "dur_sum": 85.817,
+ "span_diff": -0.0,
+ "span_tol": 0.436,
+ "span_pass": true,
+ "page_gaps": [
+  {
+   "page": 595,
+   "span": 160.418,
+   "covered": 85.817,
+   "uncovered": 74.601
+  }
+ ],
+ "page_tiling_n": 3,
+ "cut_db_max": -16.2,
+ "bad_cuts": [],
+ "cut_db_min": -44.0,
+ "holes": [],
+ "overlaps": [],
+ "pass": true,
+ "shifts": [],
+ "shorts": [
+  {
+   "key": "091006",
+   "ratio": 0.587,
+   "recall": 1.0,
+   "charsim": 0.929,
+   "lead_ok": true,
+   "verdict": "short_ok"
+  }
+ ],
+ "pagegate": {
+  "median": 1.0,
+  "rows": [
+   {
+    "page": 595,
+    "key": "091001",
+    "recall": 1.0,
+    "charsim": 0.833,
+    "tok_ratio": 1.0
+   }
+  ],
+  "flags": []
+ },
+ "blocked": [],
+ "long_ratio_review": [],
+ "long_ratio_block": []
+}
