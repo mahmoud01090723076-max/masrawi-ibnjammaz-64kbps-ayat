@@ -64,8 +64,9 @@ for k in keys:
     if f.get('muqattaa'):
         # muqatta'at: whisper merges the letter names into one token ("الفلام من")
         r = max(r, difflib.SequenceMatcher(None, ''.join(exp), ''.join(got), autojunk=False).ratio())
-    res.append({'key': k, 'recall': round(r, 3), 'n_exp': len(exp), 'n_got': len(got),
+    cs=difflib.SequenceMatcher(None,''.join(exp),''.join(got),autojunk=False).ratio()
+    res.append({'key': k, 'recall': round(r, 3), 'charsim': round(cs,3), 'n_exp': len(exp), 'n_got': len(got),
                 'exp': ' '.join(exp)[:90], 'got': ' '.join(got)[:90]})
-    print('%-8s recall=%.2f exp=%d got=%d | %s' % (k, r, len(exp), len(got), ' '.join(got)[:60]), flush=True)
+    print('%-8s recall=%.2f charsim=%.2f exp=%d got=%d | %s' % (k, r, cs, len(exp), len(got), ' '.join(got)[:60]), flush=True)
 if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False, indent=1)
 print('DONE', len(res), flush=True)

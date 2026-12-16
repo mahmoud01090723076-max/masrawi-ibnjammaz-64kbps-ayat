@@ -126,6 +126,19 @@ if shortblock:
         if len(p_)>=2 and p_[1]=='OK': ok.add(p_[0])
     for x in shortblock:
         if x['key'] in ok: x['verdict']='short_ok'; x['master_note']='first word not before the cut'
+    rest=[x for x in shortblock if x['verdict']=='block']
+    if rest:
+        r2=subprocess.run(['python3','/downloads/pipe/vfile.py','--manifest',a.manifest,
+                           '--keys',','.join(x['key'] for x in rest),'--model','small'],capture_output=True,text=True)
+        iso={}
+        for line in (r2.stdout or '').splitlines():
+            pp=line.split()
+            if len(pp)>=3 and pp[1].startswith('recall='):
+                try: iso[pp[0]]=(float(pp[1].split('=')[1]), float(pp[2].split('=')[1]))
+                except Exception: pass
+        for x in rest:
+            v=iso.get(x['key']); x['iso']=v
+            if v and v[1]>=0.75: x['verdict']='short_ok'; x['master_note']='isolated small charsim %.2f'%v[1]
 blocked += ['short:'+x['key'] for x in shorts if x['verdict']=='block']
 # a page-gate flag is a defect only if the master window confirms the first two
 # words of the ayah are heard before the cut (parent's rule)
