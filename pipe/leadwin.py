@@ -12,8 +12,8 @@ from faster_whisper import WhisperModel
 def toks(t): return [n for n in (norm_ar(x) for x in t.split()) if n]
 def sim(a,b): return difflib.SequenceMatcher(None,a,b).ratio()
 ap=argparse.ArgumentParser(); ap.add_argument('--manifest',required=True); ap.add_argument('--keys',required=True)
-ap.add_argument('--pre',type=float,default=6.0); ap.add_argument('--post',type=float,default=2.0)
-ap.add_argument('--model',default='base'); ap.add_argument('--prefix',default='jammaz'); ap.add_argument('--page-dir',default='/downloads/jp')
+ap.add_argument('--pre',type=float,default=4.5); ap.add_argument('--post',type=float,default=2.5)
+ap.add_argument('--model',default='small'); ap.add_argument('--prefix',default='jammaz'); ap.add_argument('--page-dir',default='/downloads/jp')
 a=ap.parse_args()
 man=json.load(open(a.manifest)); fs=man['files']; idx={f['key']:i for i,f in enumerate(fs)}
 spans={int(k):v for k,v in man['page_spans'].items()}
@@ -40,15 +40,34 @@ for key in [k for k in a.keys.split(',') if k]:
         pass
     subprocess.run(['ffmpeg','-v','error','-y','-ss','%.3f'%t0,'-t','%.3f'%dur,'-i',src,'-ac','1','-ar','16000','-b:a','64k',tmp],check=True)
     parts.append((tmp, t0))
-    ws=[]
+    ws=[]; segs_all=[]; base0=t0
     for part,base in parts:
         segs,_=m.transcribe(part,language='ar',word_timestamps=True,beam_size=1,vad_filter=False,condition_on_previous_text=False)
         for sg in segs:
+            segs_all.append(sg)
             for w in (sg.words or []): ws.append((w.start+base, norm_ar(w.word)))
     ws.sort()
     exp=toks(f.get('expected') or '')
     first=[exp[0]]
-    hits=[(t,w) for t,w in ws if any(sim(e,w)>=0.7 for e in first)]
-    before=[h for h in hits if h[0]<local-0.25]
-    verdict='DEFECT' if before else 'OK'
-    print('%-8s %-6s cut=%.2f heard_before=%s | %s'%(key,verdict,local,[(round(t,2),w) for t,w in before[-3:]],' '.join(w for _,w in ws[-10:])))
+    # parent's proven recipe: concatenate the first TWO expected words and look for that
+    # string inside the joined transcript of the words that ENDED before the cut (-0.35 s)
+    target=''.join(exp[:2])
+    ended=[(t+0.0,w) for t,w in ws]
+    joined=''.join(w for (t,w) in ws if t < local-0.35)
+    best=0.0; where=-1
+    L=len(target)
+    for k in range(0, max(1,len(joined)-L+3)):
+        for ln in (L-1,L,L+1,L+2):
+            if ln<=0: continue
+            seg=joined[k:k+ln]
+            r=sim(target,seg)
+            if r>best: best=r; where=k
+    straddle=[]
+    for s_ in segs_all:
+        for w_ in (s_.words or []):
+            a=w_.start+base0; b=w_.end+base0
+            if a<local-0.15 and b>local+0.15: straddle.append((a,b,w_.word.strip()))
+    confirmed = best>=0.8 or bool(straddle)
+    verdict='DEFECT' if confirmed else 'OK'
+    before=[(0.0,'charsim=%.2f'%best)]+[(a,'STRADDLE %s'%w) for a,b,w in straddle]
+    print('%-8s %-12s cut=%.2f heard_before=%s | %s'%(key,verdict,local,[(round(t,2),w) for t,w in before[-3:]],' '.join(w for _,w in ws[-10:])))

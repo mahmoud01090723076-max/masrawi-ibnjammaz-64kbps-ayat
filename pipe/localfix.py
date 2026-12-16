@@ -16,7 +16,7 @@ q=Quran()
 ap=argparse.ArgumentParser()
 ap.add_argument('--manifest',required=True); ap.add_argument('--keys',required=True)
 ap.add_argument('--prefix',default='jammaz'); ap.add_argument('--page-dir',default='/downloads/jp')
-ap.add_argument('--asr-dir',default='/tmp')
+ap.add_argument('--asr-dir',default='/tmp'); ap.add_argument('--force-start',type=float,default=None)
 a=ap.parse_args()
 man=json.load(open(a.manifest)); s=man['surah']; outdir=os.path.dirname(a.manifest)
 files=man['files']; idx={f['key']:i for i,f in enumerate(files)}
@@ -75,7 +75,7 @@ for key in [k for k in a.keys.split(',') if k]:
     m2=[a for e,a in pairs if e>=len(exp1)]
     cov1=len(m1)/len(exp1); cov2=len(m2)/len(exp2)
     need1 = 0.3 if len(exp1)<=4 else 0.6
-    if not m1 or cov1<need1 or cov2<0.4:
+    if a.force_start is None and (not m1 or cov1<need1 or cov2<0.4):
         print(key,'WEAK_ALIGN %.2f/%.2f'%(cov1,cov2)); report.append((key,'weak',cov1,cov2)); continue
     last=max(m1); first=min(m1)
     t_start=f['start']; 
@@ -91,7 +91,9 @@ for key in [k for k in a.keys.split(',') if k]:
     lead=0
     while lead<len(exp1) and lead not in matched_exp1: lead+=1
     new_start=t_start
-    if lead>0 or win[first]['s'] < t_start-0.2:
+    if a.force_start is not None:
+        new_start=float(a.force_start); print('%s forcing start to %.2f'%(key,new_start))
+    elif lead>0 or win[first]['s'] < t_start-0.2:
         k=max(1,lead)
         j=max(0,first-k)
         cand = gcut(win[j-1]['e'], win[j]['s']) if j>0 else max(0.0, win[j]['s']-0.35)

@@ -130,6 +130,8 @@ blocked += ['page:'+k for k in confirmed]
 g['shorts']=shorts; g['pagegate']={'median':med,'rows':pg,'flags':flags}
 g['blocked']=blocked
 g['long_ratio_review']=[r['key'] for r in g['ratios'] if r['ratio']>1.55]
+g['long_ratio_block']=[r['key'] for r in g['ratios'] if r['ratio']>2.0 and not (files.get(r['key']) or {}).get('muqattaa')]
+blocked += ['long:'+k for k in g['long_ratio_block']]
 g['pass']=not blocked
 json.dump(g,open(a.gates,'w'),ensure_ascii=False,indent=1)
 print('surah %03d verdict %s | shorts=%s | pageflags=%s | blocked=%s'%(s,'PASS' if g['pass'] else 'FAIL',
