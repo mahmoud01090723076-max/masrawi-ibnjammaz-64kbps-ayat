@@ -339,17 +339,17 @@
   },
   {
    "key": "041048",
-   "dur": 15.79,
+   "dur": 16.019,
    "words": 12,
-   "spw": 1.316,
-   "ratio": 0.833
+   "spw": 1.335,
+   "ratio": 0.845
   },
   {
    "key": "041049",
-   "dur": 16.35,
+   "dur": 16.121,
    "words": 11,
-   "spw": 1.486,
-   "ratio": 0.941
+   "spw": 1.466,
+   "ratio": 0.928
   },
   {
    "key": "041050",
@@ -782,7 +782,7 @@
  "bad_size": [],
  "span": 1247.47,
  "dur_sum": 1247.47,
- "span_diff": -0.0,
+ "span_diff": 0.0,
  "span_tol": 1.45,
  "span_pass": true,
  "page_gaps": [
