@@ -1,0 +1,166 @@
+{
+ "surah": 114,
+ "pages": [
+  603,
+  604
+ ],
+ "total_audio": 186.64,
+ "repaired": [],
+ "page_spans": {
+  "603": [
+   0.0,
+   99.213
+  ],
+  "604": [
+   99.213,
+   186.645
+  ]
+ },
+ "page_overlaps": {},
+ "widened": [],
+ "files": [
+  {
+   "key": "114000",
+   "kind": "basmalah",
+   "start": 147.31,
+   "end": 153.075,
+   "dur": 5.765,
+   "lufs": -19.0,
+   "tp": -10.58,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 46855,
+   "cut_db_start": -35.4,
+   "cut_db_end": -46.2,
+   "asr_coverage": null,
+   "asr": "بسم الله روحمن روحيم كل"
+  },
+  {
+   "key": "114001",
+   "kind": "ayah",
+   "start": 153.075,
+   "end": 157.37,
+   "dur": 4.295,
+   "lufs": -19.01,
+   "tp": -10.16,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 35152,
+   "cut_db_start": -46.2,
+   "cut_db_end": -23.1,
+   "asr_coverage": [
+    3,
+    4
+   ],
+   "asr": "أعوذ برب الناس",
+   "expected": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+  },
+  {
+   "key": "114002",
+   "kind": "ayah",
+   "start": 157.37,
+   "end": 161.58,
+   "dur": 4.21,
+   "lufs": -19.01,
+   "tp": -11.2,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 34525,
+   "cut_db_start": -23.1,
+   "cut_db_end": -26.1,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "ملك الناس",
+   "expected": "مَلِكِ ٱلنَّاسِ"
+  },
+  {
+   "key": "114003",
+   "kind": "ayah",
+   "start": 161.58,
+   "end": 165.25,
+   "dur": 3.67,
+   "lufs": -18.98,
+   "tp": -10.85,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 30137,
+   "cut_db_start": -26.1,
+   "cut_db_end": -30.0,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "الى الناس",
+   "expected": "إِلَٰهِ ٱلنَّاسِ"
+  },
+  {
+   "key": "114004",
+   "kind": "ayah",
+   "start": 165.25,
+   "end": 171.53,
+   "dur": 6.28,
+   "lufs": -18.99,
+   "tp": -11.13,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 51035,
+   "cut_db_start": -30.0,
+   "cut_db_end": -22.0,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "من شر الوصواص الخن الناس",
+   "expected": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ"
+  },
+  {
+   "key": "114005",
+   "kind": "ayah",
+   "start": 171.53,
+   "end": 178.32,
+   "dur": 6.79,
+   "lufs": -19.01,
+   "tp": -11.21,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 55005,
+   "cut_db_start": -22.0,
+   "cut_db_end": -24.0,
+   "asr_coverage": [
+    3,
+    5
+   ],
+   "asr": "الذي يوز وصفر سدور الناس",
+   "expected": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ"
+  },
+  {
+   "key": "114006",
+   "kind": "ayah",
+   "start": 178.32,
+   "end": 186.645,
+   "dur": 8.325,
+   "lufs": -19.02,
+   "tp": -10.84,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 67335,
+   "cut_db_start": -24.0,
+   "cut_db_end": -59.9,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "من الجنة والناس",
+   "expected": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+  }
+ ]
+}
