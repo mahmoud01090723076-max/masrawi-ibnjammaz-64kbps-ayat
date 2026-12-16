@@ -10,17 +10,17 @@
  "ratios": [
   {
    "key": "038001",
-   "dur": 6.3,
+   "dur": 5.25,
    "words": 4,
-   "spw": 1.575,
-   "ratio": 0.999
+   "spw": 1.312,
+   "ratio": 0.832
   },
   {
    "key": "038002",
-   "dur": 8.0,
+   "dur": 8.31,
    "words": 6,
-   "spw": 1.333,
-   "ratio": 0.846
+   "spw": 1.385,
+   "ratio": 0.879
   },
   {
    "key": "038003",
@@ -638,57 +638,57 @@
   },
   {
    "key": "038001",
-   "self": 0.765,
+   "self": 0.8,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "038002",
-   "self": 0.884,
-   "prev": 0.0,
-   "next": 0.0,
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.1,
    "flag": false
   },
   {
    "key": "038003",
-   "self": 0.901,
+   "self": 1.0,
    "prev": 0.167,
    "next": 0.2,
    "flag": false
   },
   {
    "key": "038004",
-   "self": 0.871,
+   "self": 1.0,
    "prev": 0.1,
-   "next": 0.125,
+   "next": 0.25,
    "flag": false
   },
   {
    "key": "038005",
    "self": 1.0,
-   "prev": 0.1,
+   "prev": 0.2,
    "next": 0.417,
    "flag": false
   },
   {
    "key": "038006",
-   "self": 1.0,
+   "self": 0.949,
    "prev": 0.625,
-   "next": 0.4,
+   "next": 0.3,
    "flag": false
   },
   {
    "key": "038007",
-   "self": 1.0,
+   "self": 0.959,
    "prev": 0.167,
    "next": 0.2,
    "flag": false
   },
   {
    "key": "038008",
-   "self": 0.896,
-   "prev": 0.3,
+   "self": 1.0,
+   "prev": 0.2,
    "next": 0.143,
    "flag": false
   },
@@ -708,43 +708,43 @@
   },
   {
    "key": "038011",
-   "self": 0.958,
-   "prev": 0.3,
-   "next": 0.25,
+   "self": 1.0,
+   "prev": 0.2,
+   "next": 0.125,
    "flag": false
   },
   {
    "key": "038012",
-   "self": 0.75,
+   "self": 1.0,
    "prev": 0.167,
-   "next": 0.143,
+   "next": 0.286,
    "flag": false
   },
   {
    "key": "038013",
-   "self": 0.857,
+   "self": 1.0,
    "prev": 0.25,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "038014",
-   "self": 1.0,
+   "self": 0.884,
    "prev": 0.0,
    "next": 0.2,
    "flag": false
   },
   {
    "key": "038015",
-   "self": 0.896,
+   "self": 1.0,
    "prev": 0.286,
    "next": 0.125,
    "flag": false
   },
   {
    "key": "038016",
-   "self": 0.806,
-   "prev": 0.1,
+   "self": 1.0,
+   "prev": 0.2,
    "next": 0.182,
    "flag": false
   },
@@ -1287,7 +1287,7 @@
    "key": "038007",
    "ratio": 0.643,
    "recall": 1.0,
-   "charsim": 0.923,
+   "charsim": 0.987,
    "lead_ok": true,
    "verdict": "short_ok"
   }
@@ -1298,9 +1298,9 @@
    {
     "page": 453,
     "key": "038001",
-    "recall": 0.25,
-    "charsim": 0.765,
-    "tok_ratio": 1.0
+    "recall": 0.5,
+    "charsim": 0.8,
+    "tok_ratio": 0.75
    },
    {
     "page": 454,
