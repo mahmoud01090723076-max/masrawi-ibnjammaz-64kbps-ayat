@@ -10,17 +10,17 @@
  "ratios": [
   {
    "key": "040001",
-   "dur": 5.06,
+   "dur": 8.105,
    "words": 1,
-   "spw": 5.06,
-   "ratio": 3.05
+   "spw": 8.105,
+   "ratio": 4.885
   },
   {
    "key": "040002",
-   "dur": 8.614,
+   "dur": 7.899,
    "words": 6,
-   "spw": 1.436,
-   "ratio": 0.866
+   "spw": 1.317,
+   "ratio": 0.794
   },
   {
    "key": "040003",
@@ -610,16 +610,16 @@
  "sims": [
   {
    "key": "040000",
-   "self": 0.974,
+   "self": 0.788,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "040001",
-   "self": 1.0,
+   "self": 0.625,
    "prev": 0.0,
-   "next": 0.0,
+   "next": 0.167,
    "flag": false
   },
   {
@@ -1248,14 +1248,14 @@
  "shifts": [],
  "shorts": [],
  "pagegate": {
-  "median": 0.75,
+  "median": 0.733,
   "rows": [
    {
     "page": 467,
     "key": "040001",
-    "recall": 1.0,
-    "charsim": 1.0,
-    "tok_ratio": 0.5
+    "recall": 0.625,
+    "charsim": 0.625,
+    "tok_ratio": 1.0
    },
    {
     "page": 468,

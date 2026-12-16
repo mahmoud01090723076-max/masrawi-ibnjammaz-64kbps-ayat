@@ -72,54 +72,56 @@
    "key": "040000",
    "kind": "basmalah",
    "start": 284.895,
-   "end": 289.076,
-   "dur": 4.181,
-   "lufs": -19.0,
-   "tp": -11.66,
+   "end": 286.746,
+   "dur": 1.851,
+   "lufs": -19.06,
+   "tp": -11.95,
    "lra": 0.0,
    "clip": 0,
    "norm_type": "gain",
-   "size": 34316,
+   "size": 15508,
    "cut_db_start": -43.8,
    "cut_db_end": -14.6,
    "asr_coverage": null,
-   "asr": "بسم الله الرحمن الرحيم"
+   "asr": "بسم الله الرحمن الرحيم",
+   "local_fix": true
   },
   {
    "key": "040001",
    "kind": "ayah",
-   "start": 289.076,
-   "end": 294.136,
-   "dur": 5.06,
+   "start": 286.746,
+   "end": 294.851,
+   "dur": 8.105,
    "lufs": -19.01,
    "tp": -11.2,
    "lra": 0.0,
    "clip": 0,
    "norm_type": "gain",
-   "size": 41213,
+   "size": 65663,
    "cut_db_start": -14.6,
    "cut_db_end": -14.3,
    "asr_coverage": [
     1,
-    1
+    2
    ],
    "asr": "حاميم",
    "expected": "حمٓ",
    "expected_align": "حا ميم",
-   "muqattaa": true
+   "muqattaa": true,
+   "local_fix": true
   },
   {
    "key": "040002",
    "kind": "ayah",
-   "start": 294.136,
+   "start": 294.851,
    "end": 302.75,
-   "dur": 8.614,
-   "lufs": -18.99,
-   "tp": -10.04,
+   "dur": 7.899,
+   "lufs": -19.0,
+   "tp": -10.19,
    "lra": 0.0,
    "clip": 0,
    "norm_type": "gain",
-   "size": 69634,
+   "size": 63991,
    "cut_db_start": -14.3,
    "cut_db_end": -44.1,
    "asr_coverage": [
@@ -127,7 +129,8 @@
     6
    ],
    "asr": "تنزل الكتاب من الله العزيز العليم",
-   "expected": "تَنزِيلُ ٱلۡكِتَٰبِ مِنَ ٱللَّهِ ٱلۡعَزِيزِ ٱلۡعَلِيمِ"
+   "expected": "تَنزِيلُ ٱلۡكِتَٰبِ مِنَ ٱللَّهِ ٱلۡعَزِيزِ ٱلۡعَلِيمِ",
+   "local_fix": true
   },
   {
    "key": "040003",
