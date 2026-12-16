@@ -10,17 +10,17 @@
  "ratios": [
   {
    "key": "021001",
-   "dur": 9.89,
+   "dur": 12.925,
    "words": 7,
-   "spw": 1.413,
-   "ratio": 0.97
+   "spw": 1.846,
+   "ratio": 1.267
   },
   {
    "key": "021002",
-   "dur": 14.355,
+   "dur": 14.402,
    "words": 11,
-   "spw": 1.305,
-   "ratio": 0.896
+   "spw": 1.309,
+   "ratio": 0.898
   },
   {
    "key": "021003",
@@ -73,24 +73,24 @@
   },
   {
    "key": "021010",
-   "dur": 12.12,
+   "dur": 9.418,
    "words": 8,
-   "spw": 1.515,
-   "ratio": 1.04
+   "spw": 1.177,
+   "ratio": 0.808
   },
   {
    "key": "021011",
-   "dur": 15.25,
+   "dur": 17.676,
    "words": 10,
-   "spw": 1.525,
-   "ratio": 1.047
+   "spw": 1.768,
+   "ratio": 1.213
   },
   {
    "key": "021012",
-   "dur": 9.34,
+   "dur": 9.616,
    "words": 7,
-   "spw": 1.334,
-   "ratio": 0.916
+   "spw": 1.374,
+   "ratio": 0.943
   },
   {
    "key": "021013",
@@ -799,7 +799,7 @@
  "sims": [
   {
    "key": "021000",
-   "self": 0.927,
+   "self": 0.743,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
@@ -808,7 +808,7 @@
    "key": "021001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.091,
+   "next": 0.0,
    "flag": false
   },
   {
@@ -869,7 +869,7 @@
   },
   {
    "key": "021010",
-   "self": 1.0,
+   "self": 0.896,
    "prev": 0.0,
    "next": 0.1,
    "flag": false
@@ -1609,25 +1609,32 @@
  "cut_db_max": -17.8,
  "bad_cuts": [],
  "cut_db_min": -37.1,
+ "holes": [],
+ "overlaps": [],
  "pass": true,
+ "shifts": [
+  [
+   "lead",
+   "021020"
+  ]
+ ],
  "shorts": [],
  "pagegate": {
-  "median": 1.0,
+  "median": 0.857,
   "rows": [
    {
     "page": 322,
     "key": "021001",
     "recall": 0.571,
-    "charsim": 0.727,
-    "tok_ratio": 1.286,
-    "window_confirmed": false
+    "charsim": 0.686,
+    "tok_ratio": 1.286
    },
    {
     "page": 323,
-    "key": "021011",
-    "recall": 1.0,
-    "charsim": 0.933,
-    "tok_ratio": 1.1
+    "key": "021012",
+    "recall": 0.857,
+    "charsim": 0.877,
+    "tok_ratio": 1.0
    },
    {
     "page": 324,
@@ -1686,17 +1693,9 @@
     "tok_ratio": 1.0
    }
   ],
-  "flags": [
-   {
-    "page": 322,
-    "key": "021001",
-    "recall": 0.571,
-    "charsim": 0.727,
-    "tok_ratio": 1.286,
-    "window_confirmed": false
-   }
-  ]
+  "flags": []
  },
  "blocked": [],
- "long_ratio_review": []
+ "long_ratio_review": [],
+ "long_ratio_block": []
 }
