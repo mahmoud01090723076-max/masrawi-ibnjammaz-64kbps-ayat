@@ -829,10 +829,10 @@
   },
   {
    "key": "023118",
-   "dur": 8.63,
+   "dur": 10.443,
    "words": 7,
-   "spw": 1.233,
-   "ratio": 0.806
+   "spw": 1.492,
+   "ratio": 0.976
   }
  ],
  "coverage_exceptions": [],
@@ -1667,8 +1667,8 @@
   },
   {
    "key": "023118",
-   "self": 0.836,
-   "prev": 0.111,
+   "self": 0.714,
+   "prev": 0.167,
    "next": 0.0,
    "flag": false
   }
@@ -1679,8 +1679,8 @@
   "023089"
  ],
  "bad_size": [],
- "span": 1591.14,
- "dur_sum": 1591.14,
+ "span": 1592.953,
+ "dur_sum": 1592.953,
  "span_diff": 0.0,
  "span_tol": 3.114,
  "span_pass": true,
@@ -1769,5 +1769,6 @@
   "flags": []
  },
  "blocked": [],
- "long_ratio_review": []
+ "long_ratio_review": [],
+ "long_ratio_block": []
 }
