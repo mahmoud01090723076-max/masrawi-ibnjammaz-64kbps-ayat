@@ -45,8 +45,13 @@ for r in g['ratios']:
     exp=toks(f.get('expected') or '')
     gw=got_in(f['start'],f['end'])
     rec=fuzzy_recall(exp, gw); cs=char_sim(exp, gw)
-    verdict='short_ok' if (rec>=0.8 or cs>=0.75) else 'block'
-    shorts.append({'key':k,'ratio':r['ratio'],'recall':round(rec,3),'charsim':round(cs,3),'verdict':verdict})
+    # the first expected word must be heard inside the file: a leading word that
+    # sits in the previous file is a boundary defect, not a fast reading
+    lead_ok=True
+    if exp:
+        lead_ok=any(difflib.SequenceMatcher(None,exp[0],g).ratio()>=0.7 for g in gw)
+    verdict='short_ok' if ((rec>=0.8 or cs>=0.75) and lead_ok) else 'block'
+    shorts.append({'key':k,'ratio':r['ratio'],'recall':round(rec,3),'charsim':round(cs,3),'lead_ok':lead_ok,'verdict':verdict})
 # page gate: first ayah file starting on each page
 pg=[]
 spans={int(k):v for k,v in (man.get('page_spans') or {}).items()}
@@ -66,11 +71,36 @@ for p in sorted(first):
 med=sorted(x['recall'] for x in pg)[len(pg)//2] if pg else 0
 flags=[x for x in pg if (x['tok_ratio']<0.6 or x['recall']<med-0.3) and x['recall']<0.8 and x['charsim']<0.75]
 blocked=[]
+def heard(tok, t0, t1):
+    return any(difflib.SequenceMatcher(None,tok,w['n']).ratio()>=0.7
+               for w in words if t0<=(w['s']+w['e'])/2<t1)
+shifts=[]
+for i,f in enumerate(man['files']):
+    if f['kind']!='ayah': continue
+    exp=toks(f.get('expected') or '')
+    if not exp: continue
+    prev=man['files'][i-1] if i>0 else None
+    nxt=man['files'][i+1] if i+1<len(man['files']) else None
+    own=got_in(f['start'],f['end'])
+    rec=fuzzy_recall(exp, own)
+    if rec >= 0.8: continue          # text complete inside the file: no shift
+    if not heard(exp[0], f['start']-0.1, f['end']+0.1) and prev is not None:
+        tail3=[w['n'] for w in words if prev['start']<=(w['s']+w['e'])/2<f['start']][-3:]
+        if any(difflib.SequenceMatcher(None,exp[0],t).ratio()>=0.7 for t in tail3):
+            shifts.append(('lead',f['key']))
+    if not heard(exp[-1], f['start']-0.1, f['end']+0.1) and nxt is not None:
+        head3=[w['n'] for w in words if f['end']<=(w['s']+w['e'])/2<nxt['end']][:3]
+        if any(difflib.SequenceMatcher(None,exp[-1],t).ratio()>=0.7 for t in head3):
+            shifts.append(('tail',f['key']))
+g['shifts']=shifts      # review signal only: word timing is unreliable, the file's own
+                        # text (self-similarity + ratio band) is the judge
 if g.get('missing') or g.get('extra'): blocked.append('keys')
 if g.get('sim_flags'): blocked += ['sim:'+x['key'] for x in g['sim_flags']]
 if g.get('bad_levels'): blocked += ['lvl:'+k for k in g['bad_levels']]
 if g.get('bad_size'): blocked += ['size:'+k for k in g['bad_size']]
 if not g.get('span_pass'): blocked.append('span')
+for h in (g.get('holes') or []): blocked.append('hole:'+h['after']+'-'+h['before'])
+for o in (g.get('overlaps') or []): blocked.append('overlap:'+o['after']+'-'+o['before'])
 blocked += ['short:'+x['key'] for x in shorts if x['verdict']=='block']
 # a page-gate flag is a defect only if the master window confirms the first two
 # words of the ayah are heard before the cut (parent's rule)
@@ -82,8 +112,9 @@ if flags:
     for line in (r.stdout or '').splitlines():
         parts=line.split()
         if len(parts)>=2 and parts[1]=='DEFECT': confirmed.append(parts[0])
-for x in flags: x['window_confirmed']= x['key'] in confirmed
-blocked += ['page:'+k for k in confirmed]
+for x in flags: x['window_note']= x['key'] in confirmed
+# text wins over the master window (whisper merges short words, so window timing is unreliable)
+blocked += ['page:'+x['key'] for x in flags]
 g['shorts']=shorts; g['pagegate']={'median':med,'rows':pg,'flags':flags}
 g['blocked']=blocked
 g['long_ratio_review']=[r['key'] for r in g['ratios'] if r['ratio']>1.55]

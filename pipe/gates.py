@@ -96,10 +96,17 @@ def main():
          "span":round(span,3),"dur_sum":round(ssum,3),"span_diff":round(ssum-span,3),"span_tol":round(tol,3),
          "span_pass":abs(ssum-span)<=tol,
          "page_gaps":page_gaps,"page_tiling_n":len(pgs),"cut_db_max":(max(cdb) if cdb else None),"bad_cuts":bad_cut,"cut_db_min":(min(cdb) if cdb else None),"cut_db_max":(max(cdb) if cdb else None)}
-    res["pass"]= (not missing) and res["coverage_pass"] and (not res["sim_flags"]) and (not bad_lvl) and (not bad_size) and res["span_pass"] and (len(bad_cut) <= max(2, int(0.02*len(files))))
+    # holes and overlaps inside the surah's own span: a shifted boundary shows up here
+    holes=[]; overlaps=[]
+    for i in range(1,len(files)):
+        gap=files[i]["start"]-files[i-1]["end"]
+        if gap>2.0: holes.append({"after":files[i-1]["key"],"before":files[i]["key"],"gap":round(gap,3)})
+        if -gap>0.5: overlaps.append({"after":files[i-1]["key"],"before":files[i]["key"],"overlap":round(-gap,3)})
+    res["holes"]=holes; res["overlaps"]=overlaps
+    res["pass"]= (not missing) and res["coverage_pass"] and (not res["sim_flags"]) and (not bad_lvl) and (not bad_size) and res["span_pass"] and (not holes) and (not overlaps) and (len(bad_cut) <= max(2, int(0.02*len(files))))
     json.dump(res,open(a.out,"w"),ensure_ascii=False,indent=1)
-    print("surah %03d files=%d missing=%d cov=%.1f%% simflags=%d badlvl=%d badsize=%d span_diff=%+.3f %s"%(
-        s,len(files),len(missing),cov_pct*100,len(res["sim_flags"]),len(bad_lvl),len(bad_size),res["span_diff"],
+    print("surah %03d files=%d missing=%d cov=%.1f%% simflags=%d badlvl=%d badsize=%d holes=%d overlaps=%d span_diff=%+.3f %s"%(
+        s,len(files),len(missing),cov_pct*100,len(res["sim_flags"]),len(bad_lvl),len(bad_size),len(holes),len(overlaps),res["span_diff"],
         "PASS" if res["pass"] else "FAIL"))
     for x in res["sim_flags"][:10]: print("  FLAG",x)
     for k in missing[:10]: print("  MISSING",k)

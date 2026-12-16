@@ -85,17 +85,33 @@ for key in [k for k in a.keys.split(',') if k]:
     if last+1<len(win): new_end=gcut(win[last]['e'],win[last+1]['s'])
     else: new_end=min(total,win[last]['e']+0.35)
     new_end=min(new_end, nxt['end']-0.4)
+    # how many leading words of this ayah are unmatched (their audio sits in the previous file)
+    matched_exp1=set(e for e,a in pairs if e<len(exp1))
+    lead=0
+    while lead<len(exp1) and lead not in matched_exp1: lead+=1
+    new_start=t_start
+    if lead>0 or win[first]['s'] < t_start-0.2:
+        k=max(1,lead)
+        j=max(0,first-k)
+        cand = gcut(win[j-1]['e'], win[j]['s']) if j>0 else max(0.0, win[j]['s']-0.35)
+        if prev is not None and cand > prev['start']+0.4: new_start=cand
+        elif prev is None and cand >= 0.0: new_start=cand
+        else: new_start=t_start
     # keep a sane minimum length
     if new_end-t_start < 0.5: print(key,'TOO_SHORT_RESULT'); continue
-    m,dur=encode_span(t_start,new_end,os.path.join(outdir,key+'.mp3'))
-    f.update({'start':round(t_start,3),'end':round(new_end,3),'dur':round(dur,3),'lufs':m['lufs'],'tp':m['tp'],
+    if new_start!=t_start and prev is not None:
+        mp,durp=encode_span(prev['start'],new_start,os.path.join(outdir,prev['key']+'.mp3'))
+        prev.update({'end':round(new_start,3),'dur':round(durp,3),'lufs':mp['lufs'],'tp':mp['tp'],
+                     'clip':mp['clip'],'size':os.path.getsize(os.path.join(outdir,prev['key']+'.mp3')),'local_fix':True})
+    m,dur=encode_span(new_start,new_end,os.path.join(outdir,key+'.mp3'))
+    f.update({'start':round(new_start,3),'end':round(new_end,3),'dur':round(dur,3),'lufs':m['lufs'],'tp':m['tp'],
               'clip':m['clip'],'size':os.path.getsize(os.path.join(outdir,key+'.mp3')),
               'asr':' '.join(w['n'] for w in win[first:last+1]),'asr_coverage':[len(m1),len(exp1)],'local_fix':True})
     # the next file now starts at new_end
     m2,dur2=encode_span(new_end,nxt['end'],os.path.join(outdir,nxt['key']+'.mp3'))
     nxt.update({'start':round(new_end,3),'dur':round(dur2,3),'lufs':m2['lufs'],'tp':m2['tp'],'clip':m2['clip'],
                 'size':os.path.getsize(os.path.join(outdir,nxt['key']+'.mp3')),'local_fix':True})
-    print('%-8s cov %.2f/%.2f -> %.2f-%.2f (%.2fs) | next %s %.2f-%.2f'%(key,cov1,cov2,t_start,new_end,new_end-t_start,nxt['key'],new_end,nxt['end']))
+    print('%-8s cov %.2f/%.2f -> %.2f-%.2f (%.2fs) | next %s %.2f-%.2f'%(key,cov1,cov2,new_start,new_end,new_end-new_start,nxt['key'],new_end,nxt['end']))
     report.append((key,'fixed',cov1,cov2))
 json.dump(man,open(a.manifest,'w'),ensure_ascii=False,indent=1)
 with open(a.manifest.replace('.json','.jsonl'),'w') as jf:
