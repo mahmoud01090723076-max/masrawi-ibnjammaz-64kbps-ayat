@@ -33,7 +33,7 @@ for k in [x for x in a.keys.split(',') if x]:
     if not exp: print(k,'NO_EXP'); continue
     bad=[]
     for tok in exp[:2]:
-        hits=[(t,w) for t,w in ws if difflib.SequenceMatcher(None,tok,w).ratio()>=0.7]
+        hits=[(t,w) for t,w in ws if difflib.SequenceMatcher(None,tok,w, autojunk=False).ratio()>=0.7]
         before=[h for h in hits if local-4.0<=h[0]<local-0.3]
         if before: bad.append((tok,before[-1][0],local-before[-1][0]))
     verdict='OK' if not bad else 'DEFECT '+' '.join('%s@%.2f(lead %.2f)'%(t,x,l) for t,x,l in bad)

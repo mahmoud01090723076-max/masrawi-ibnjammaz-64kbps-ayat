@@ -13,7 +13,7 @@ def toks(s): return [n for n in (norm_ar(t) for t in s.split()) if n]
 def best(tok, got):
     b=0.0; bi=-1
     for i,g in enumerate(got):
-        r=difflib.SequenceMatcher(None,tok,g).ratio()
+        r=difflib.SequenceMatcher(None,tok,g, autojunk=False).ratio()
         if r>b: b,ri=r,i; bi=i
     return b,bi
 
@@ -46,7 +46,7 @@ for k in [x for x in a.keys.split(',') if x]:
     exp=toks(f.get('expected_align') or f.get('expected') or '')
     if not exp: print(k,'NO_EXP'); continue
     first=exp[0]
-    hits=[(t,w) for t,w in ws if difflib.SequenceMatcher(None,first,w).ratio()>=0.7]
+    hits=[(t,w) for t,w in ws if difflib.SequenceMatcher(None,first,w, autojunk=False).ratio()>=0.7]
     last_before=[h for h in hits if local-4.0<=h[0]<local-0.3]   # only just before the cut
     verdict='OK'
     if last_before: verdict='DEFECT first word at %.2f (cut %.2f, lead %.2f)'%(last_before[-1][0],local,local-last_before[-1][0])

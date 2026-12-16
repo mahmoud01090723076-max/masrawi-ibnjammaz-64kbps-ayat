@@ -10,7 +10,7 @@ sys.path.insert(0,'/downloads/pipe')
 from qdata import norm_ar
 from faster_whisper import WhisperModel
 def toks(t): return [n for n in (norm_ar(x) for x in t.split()) if n]
-def sim(a,b): return difflib.SequenceMatcher(None,a,b).ratio()
+def sim(a,b): return difflib.SequenceMatcher(None,a,b, autojunk=False).ratio()
 ap=argparse.ArgumentParser(); ap.add_argument('--manifest',required=True); ap.add_argument('--keys',required=True)
 ap.add_argument('--pre',type=float,default=4.5); ap.add_argument('--post',type=float,default=2.5)
 ap.add_argument('--model',default='small'); ap.add_argument('--prefix',default='jammaz'); ap.add_argument('--page-dir',default='/downloads/jp')

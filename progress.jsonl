@@ -105,3 +105,31 @@
 {"s": 29, "ev": "verdict", "pass_": true, "cov": 0.986, "blocked": [], "longrev": ["029001"], "ts": "06:31:47"}
 {"s": 29, "ev": "pushed", "files": 72, "total": 3692, "remote": "930fb1e3", "ts": "06:31:51"}
 {"ev": "round", "n_done": 1, "left": -8.1, "ts": "06:31:51"}
+{"s": 35, "ev": "verdict", "pass_": true, "cov": 1.0, "blocked": [], "longrev": [], "ts": "06:32:03"}
+{"s": 35, "ev": "pushed", "files": 48, "total": 3738, "remote": "0a390f89", "ts": "06:32:06"}
+{"s": 36, "ev": "verdict", "pass_": true, "cov": 0.976, "blocked": [], "longrev": ["036001"], "ts": "06:32:37"}
+{"ev": "round", "n_done": 0, "left": 80.0, "ts": "06:32:43"}
+{"s": 36, "ev": "pushed", "files": 86, "total": 3822, "remote": "29995f95", "ts": "06:32:44"}
+{"s": 29, "ev": "commit_fail", "out": "On branch main\nYour branch is up to date with 'origin/main'.\n\nnothing to commit, working tree clean\n", "ts": "06:32:45"}
+{"ev": "round", "n_done": 1, "left": 89.9, "ts": "06:32:45"}
+{"s": 37, "ev": "verdict", "pass_": false, "cov": 0.929, "blocked": ["sim:037090", "short:037041", "short:037090", "short:037100", "long:037017"], "longrev": ["037001", "037017", "037040", "037175"], "ts": "06:33:29"}
+{"s": 37, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["sim:037090", "short:037100", "page:037104", "long:037017"], "ts": "06:33:38"}
+{"s": 38, "ev": "verdict", "pass_": true, "cov": 0.977, "blocked": [], "longrev": ["038082"], "ts": "06:34:09"}
+{"s": 38, "ev": "pushed", "files": 91, "total": 3911, "remote": "a35ad31d", "ts": "06:34:12"}
+{"s": 39, "ev": "verdict", "pass_": false, "cov": 0.947, "blocked": ["short:039011", "short:039014", "long:039063"], "longrev": ["039063", "039071"], "ts": "06:35:03"}
+{"s": 39, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["short:039013", "long:039063"], "ts": "06:35:09"}
+{"s": 40, "ev": "verdict", "pass_": true, "cov": 0.988, "blocked": [], "longrev": ["040001"], "ts": "06:36:02"}
+{"s": 40, "ev": "pushed", "files": 88, "total": 3997, "remote": "8993e1a5", "ts": "06:36:06"}
+{"s": 41, "ev": "verdict", "pass_": true, "cov": 0.981, "blocked": [], "longrev": ["041001"], "ts": "06:36:36"}
+{"s": 41, "ev": "pushed", "files": 57, "total": 4052, "remote": "eee2e415", "ts": "06:36:40"}
+{"s": 42, "ev": "verdict", "pass_": true, "cov": 0.962, "blocked": [], "longrev": ["042001", "042002"], "ts": "06:37:22"}
+{"s": 42, "ev": "pushed", "files": 56, "total": 4106, "remote": "4f9299cb", "ts": "06:37:27"}
+{"s": 43, "ev": "verdict", "pass_": true, "cov": 0.989, "blocked": [], "longrev": [], "ts": "06:38:30"}
+{"s": 43, "ev": "pushed", "files": 92, "total": 4196, "remote": "92582e42", "ts": "06:38:36"}
+{"ev": "round", "n_done": 12, "left": -21.0, "ts": "06:38:36"}
+{"s": 37, "ev": "verdict", "pass_": false, "cov": 0.929, "blocked": ["short:037041", "short:037100", "page:037104", "long:037017"], "longrev": ["037001", "037017", "037040", "037175"], "ts": "06:40:36"}
+{"s": 37, "ev": "verdict", "pass_": false, "cov": 0.929, "blocked": ["short:037041", "short:037100", "page:037104", "long:037017"], "longrev": ["037001", "037017", "037040", "037175"], "ts": "06:41:00"}
+{"s": 37, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["short:037100", "long:037017"], "ts": "06:41:42"}
+{"s": 39, "ev": "pushed", "files": 78, "total": 4272, "remote": "94d3950e", "ts": "06:41:50"}
+{"s": 44, "ev": "verdict", "pass_": true, "cov": 0.932, "blocked": [], "longrev": ["044001", "044026", "044046"], "ts": "06:42:58"}
+{"s": 44, "ev": "pushed", "files": 62, "total": 4332, "remote": "409ef4b6", "ts": "06:43:02"}

@@ -20,7 +20,7 @@ a=ap.parse_args()
 q=Quran()
 res=json.load(open(a.out)) if os.path.exists(a.out) else {}
 m=None
-def m2(x,y): return difflib.SequenceMatcher(None,x,y).ratio()>=0.7
+def m2(x,y): return difflib.SequenceMatcher(None,x,y, autojunk=False).ratio()>=0.7
 for p in range(a.a,a.b+1):
     key=str(p)
     if key in res: continue

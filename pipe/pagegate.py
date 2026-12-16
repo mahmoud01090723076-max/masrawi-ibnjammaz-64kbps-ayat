@@ -13,7 +13,7 @@ def recall(exp, got):
     for e in exp:
         best=0.0; bi=-1
         for k in range(j, min(len(got), j+6)):
-            r=difflib.SequenceMatcher(None,e,got[k]).ratio()
+            r=difflib.SequenceMatcher(None,e,got[k], autojunk=False).ratio()
             if r>best: best,bi=r,k
         if best>=0.7: hit+=1; j=bi+1
     return hit/len(exp)
@@ -38,7 +38,7 @@ for p in sorted(first):
     got=toks(' '.join(s.text for s in segs))
     exp=toks(f.get('expected_align') or f.get('expected') or '')
     r=recall(exp,got)
-    if f.get('muqattaa'): r=max(r, difflib.SequenceMatcher(None,''.join(exp),''.join(got)).ratio())
+    if f.get('muqattaa'): r=max(r, difflib.SequenceMatcher(None,''.join(exp),''.join(got), autojunk=False).ratio())
     rows.append({'page':p,'key':f['key'],'recall':round(r,3),'n_exp':len(exp),'n_got':len(got),
                  'tok_ratio':round(len(got)/max(1,len(exp)),3),'got':' '.join(got)[:70]})
 med=sorted(x['recall'] for x in rows)[len(rows)//2] if rows else 0

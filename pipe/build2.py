@@ -229,7 +229,7 @@ def main():
             if _f0 is not None:
                 _u = units[_f0]; _ws = [gwords[i]["norm"] for i in range(_u["i0"], _u["i1"] + 1)]
                 def _m(a, b):
-                    return _dl.SequenceMatcher(None, a, b).ratio() >= 0.7
+                    return _dl.SequenceMatcher(None, a, b, autojunk=False).ratio() >= 0.7
                 _j = None
                 for _i in range(2, len(_ws)):
                     if _m(_ws[_i], "الرحيم") and _m(_ws[_i-1], "الرحمن") and _m(_ws[_i-2], "الله"):

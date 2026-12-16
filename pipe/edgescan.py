@@ -15,7 +15,7 @@ import argparse, json, os, sys, difflib
 sys.path.insert(0,'/downloads/pipe')
 from qdata import norm_ar
 def toks(t): return [n for n in (norm_ar(x) for x in t.split()) if n]
-def sim(a,b): return difflib.SequenceMatcher(None,a,b).ratio()
+def sim(a,b): return difflib.SequenceMatcher(None,a,b, autojunk=False).ratio()
 ap=argparse.ArgumentParser(); ap.add_argument('--surahs',default='1-114')
 ap.add_argument('--out',default='/downloads/state/edgescan.json'); ap.add_argument('--win',type=float,default=3.0)
 ap.add_argument('--min3',type=int,default=3)

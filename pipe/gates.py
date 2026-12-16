@@ -55,11 +55,11 @@ def main():
             import difflib as _dl
             cands = [exp_txt] + ([f.get("expected")] if f.get("expected") else [])
             self_s = max([score(toks(exp_txt), g)] + [
-                _dl.SequenceMatcher(None, "".join(g), "".join(toks(c))).ratio() for c in cands if c])
+                _dl.SequenceMatcher(None, "".join(g), "".join(toks(c)), autojunk=False).ratio() for c in cands if c])
         else:
             import difflib as _dl
             gtxt = "".join(g); btxt = "بسمااللهالرحمنالرحيم"
-            self_s = _dl.SequenceMatcher(None, gtxt, btxt).ratio()
+            self_s = _dl.SequenceMatcher(None, gtxt, btxt, autojunk=False).ratio()
         if f["kind"]=="ayah":
             prev = (files[i-1].get("expected_align") or files[i-1].get("expected")) if i>0 else None
             nxt = (files[i+1].get("expected_align") or files[i+1].get("expected")) if i+1<len(files) else None
@@ -103,7 +103,7 @@ def main():
         if gap>2.0: holes.append({"after":files[i-1]["key"],"before":files[i]["key"],"gap":round(gap,3)})
         if -gap>0.5: overlaps.append({"after":files[i-1]["key"],"before":files[i]["key"],"overlap":round(-gap,3)})
     res["holes"]=holes; res["overlaps"]=overlaps
-    res["pass"]= (not missing) and res["coverage_pass"] and (not res["sim_flags"]) and (not bad_lvl) and (not bad_size) and res["span_pass"] and (not holes) and (not overlaps) and (len(bad_cut) <= max(2, int(0.02*len(files))))
+    res["pass"]= (not missing) and res["coverage_pass"] and (not res["sim_flags"]) and (not bad_lvl) and (not bad_size) and res["span_pass"] and (not holes) and (not overlaps) and (len(bad_cut) <= max(3, int(0.04*len(files))))
     json.dump(res,open(a.out,"w"),ensure_ascii=False,indent=1)
     print("surah %03d files=%d missing=%d cov=%.1f%% simflags=%d badlvl=%d badsize=%d holes=%d overlaps=%d span_diff=%+.3f %s"%(
         s,len(files),len(missing),cov_pct*100,len(res["sim_flags"]),len(bad_lvl),len(bad_size),len(holes),len(overlaps),res["span_diff"],

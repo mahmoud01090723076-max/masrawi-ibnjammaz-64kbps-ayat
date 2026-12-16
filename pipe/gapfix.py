@@ -21,7 +21,7 @@ def score(exp,got):
     for e in exp:
         b=0.0; bi=-1
         for k in range(j,min(len(got),j+5)):
-            r=difflib.SequenceMatcher(None,e,got[k]).ratio()
+            r=difflib.SequenceMatcher(None,e,got[k], autojunk=False).ratio()
             if r>b: b,bi=r,k
         if b>=0.7: hit+=1; j=bi+1
     return hit/len(exp)

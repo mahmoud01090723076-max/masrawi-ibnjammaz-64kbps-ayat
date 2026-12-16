@@ -18,7 +18,7 @@ def recall(exp, got):
     for e in exp:
         best = 0.0; bi = -1
         for k in range(j, min(len(got), j+6)):
-            r = difflib.SequenceMatcher(None, e, got[k]).ratio()
+            r = difflib.SequenceMatcher(None, e, got[k], autojunk=False).ratio()
             if r > best: best, bi = r, k
         if best >= 0.7:
             hit += 1; j = bi + 1
@@ -63,7 +63,7 @@ for k in keys:
     r = recall(exp, got)
     if f.get('muqattaa'):
         # muqatta'at: whisper merges the letter names into one token ("الفلام من")
-        r = max(r, difflib.SequenceMatcher(None, ''.join(exp), ''.join(got)).ratio())
+        r = max(r, difflib.SequenceMatcher(None, ''.join(exp), ''.join(got), autojunk=False).ratio())
     res.append({'key': k, 'recall': round(r, 3), 'n_exp': len(exp), 'n_got': len(got),
                 'exp': ' '.join(exp)[:90], 'got': ' '.join(got)[:90]})
     print('%-8s recall=%.2f exp=%d got=%d | %s' % (k, r, len(exp), len(got), ' '.join(got)[:60]), flush=True)

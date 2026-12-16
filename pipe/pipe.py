@@ -100,7 +100,7 @@ def sim(a, b):
     hi = lb if la < lb else la
     if 3 * lo < hi:          # ratio can never reach 0.5
         return 0.0
-    return difflib.SequenceMatcher(None, a, b).ratio()
+    return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
 
 
 def align(exp, got, gap=-0.9, thresh=0.55):

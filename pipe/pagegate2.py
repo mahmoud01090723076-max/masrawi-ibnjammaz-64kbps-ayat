@@ -11,7 +11,7 @@ sys.path.insert(0,'/downloads/pipe')
 from qdata import Quran, norm_ar
 from faster_whisper import WhisperModel
 def toks(s): return [n for n in (norm_ar(t) for t in s.split()) if n]
-def sim(a,b): return difflib.SequenceMatcher(None,a,b).ratio()
+def sim(a,b): return difflib.SequenceMatcher(None,a,b, autojunk=False).ratio()
 ap=argparse.ArgumentParser(); ap.add_argument('--surahs',required=True); ap.add_argument('--model',default='small')
 ap.add_argument('--out',default='/downloads/state/pagegate2.json'); ap.add_argument('--prefix',default='jammaz')
 a=ap.parse_args()
