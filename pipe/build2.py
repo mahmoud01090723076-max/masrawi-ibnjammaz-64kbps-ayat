@@ -57,7 +57,7 @@ def encode_normalized(seg, mp3_out, bitrate=BITRATE, target_i=-19.0, target_tp=-
 
 
 
-def fill_missing(pairs, q, ayahs, exp, owner, n_asr, first_w, wmap=None):
+def fill_missing(pairs, q, ayahs, exp, owner, n_asr, first_w, wmap=None, poor_frac=0.0):
     """Give every ayah at least one ASR word.
 
     Where the DP left an ayah with no matched word (repeated phrases, dropped
@@ -67,6 +67,19 @@ def fill_missing(pairs, q, ayahs, exp, owner, n_asr, first_w, wmap=None):
     for e, a in pairs:
         matched.setdefault(owner[e], []).append(a)
     order = list(ayahs)
+    if poor_frac > 0:
+        from collections import Counter as _C
+        need_by = _C(owner)
+        weak = [ai for ai in order if matched.get(ai) and len(matched[ai]) < poor_frac * need_by.get(ai, 0)]
+        if weak:
+            drop = set()
+            for e, a in pairs:
+                if owner[e] in weak: drop.add((e, a))
+            pairs = [pp for pp in pairs if pp not in drop]
+            matched = {}
+            for e, a in pairs:
+                matched.setdefault(owner[e], []).append(a)
+            print("re-anchor weak ayahs: %s" % [q.ayah_key(x) for x in weak], flush=True)
     added = []
     for i, ai in enumerate(order):
         if matched.get(ai):
@@ -123,6 +136,7 @@ def main():
     ap.add_argument("--asr-dir", default="/tmp")
     ap.add_argument("--slack", type=int, default=1)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--reanchor", type=float, default=0.0)
     args = ap.parse_args()
     q = Quran()
     ovl = json.load(open(OVL_PATH)) if os.path.exists(OVL_PATH) else {}
@@ -192,7 +206,7 @@ def main():
                 for e, a_i in align(chunk_exp, chunk_got):
                     pairs.append((a0 + e, gi + a_i))
             gi += len(chunk_got)
-        pairs, repaired = fill_missing(pairs, q, ayahs, exp, owner, len(gwords), first_w, wmap)
+        pairs, repaired = fill_missing(pairs, q, ayahs, exp, owner, len(gwords), first_w, wmap, args.reanchor)
         if repaired:
             print("repaired ayahs with no ASR word: %s" % [q.ayah_key(a) for a in repaired], flush=True)
         matched = {}

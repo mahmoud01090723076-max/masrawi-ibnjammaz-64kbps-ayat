@@ -20,3 +20,4 @@
 {"ev": "upgrade_small", "tag": "005-a1", "pages": [120, 121], "ts": "05:00:08"}
 {"s": 5, "ev": "build_fail", "out": "TIMEOUT", "ts": "05:03:52"}
 {"ev": "round", "n_done": 2, "left": -164.1, "ts": "05:03:52"}
+{"s": 5, "ev": "verdict", "pass_": false, "cov": 0.992, "blocked": ["short:005083"], "longrev": [], "ts": "05:07:52"}
