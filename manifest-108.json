@@ -1,0 +1,108 @@
+{
+ "surah": 108,
+ "pages": [
+  601,
+  602,
+  603
+ ],
+ "total_audio": 300.59,
+ "repaired": [],
+ "page_spans": {
+  "601": [
+   0.0,
+   112.118
+  ],
+  "602": [
+   112.118,
+   201.378
+  ],
+  "603": [
+   201.378,
+   300.591
+  ]
+ },
+ "page_overlaps": {},
+ "widened": [],
+ "files": [
+  {
+   "key": "108000",
+   "kind": "basmalah",
+   "start": 181.38,
+   "end": 185.665,
+   "dur": 4.285,
+   "lufs": -18.98,
+   "tp": -11.43,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 35152,
+   "cut_db_start": -20.0,
+   "cut_db_end": -24.8,
+   "asr_coverage": null,
+   "asr": "بسم الله الرحمن الرحيم"
+  },
+  {
+   "key": "108001",
+   "kind": "ayah",
+   "start": 185.665,
+   "end": 191.55,
+   "dur": 5.885,
+   "lufs": -19.0,
+   "tp": -10.25,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 47900,
+   "cut_db_start": -24.8,
+   "cut_db_end": -29.3,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "إن أعطيناك الكوثر",
+   "expected": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ"
+  },
+  {
+   "key": "108002",
+   "kind": "ayah",
+   "start": 191.55,
+   "end": 195.325,
+   "dur": 3.775,
+   "lufs": -19.0,
+   "tp": -11.03,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 30973,
+   "cut_db_start": -29.3,
+   "cut_db_end": -22.7,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "فصلي ربك ونحر",
+   "expected": "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ"
+  },
+  {
+   "key": "108003",
+   "kind": "ayah",
+   "start": 195.325,
+   "end": 201.53,
+   "dur": 6.205,
+   "lufs": -19.0,
+   "tp": -10.9,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 50408,
+   "cut_db_start": -22.7,
+   "cut_db_end": -40.8,
+   "asr_coverage": [
+    3,
+    4
+   ],
+   "asr": "إن شانيةك والأبكر",
+   "expected": "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ"
+  }
+ ]
+}
