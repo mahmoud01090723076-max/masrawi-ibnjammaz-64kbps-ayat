@@ -10,17 +10,17 @@
  "ratios": [
   {
    "key": "003001",
-   "dur": 7.855,
+   "dur": 7.554,
    "words": 1,
-   "spw": 7.855,
-   "ratio": 5.623
+   "spw": 7.554,
+   "ratio": 5.407
   },
   {
    "key": "003002",
-   "dur": 7.1,
+   "dur": 7.401,
    "words": 7,
-   "spw": 1.014,
-   "ratio": 0.726
+   "spw": 1.057,
+   "ratio": 0.757
   },
   {
    "key": "003003",
@@ -2839,7 +2839,19 @@
   "003013"
  ],
  "cut_db_min": -180.0,
+ "holes": [],
+ "overlaps": [],
  "pass": true,
+ "shifts": [
+  [
+   "lead",
+   "003045"
+  ],
+  [
+   "lead",
+   "003140"
+  ]
+ ],
  "shorts": [],
  "pagegate": {
   "median": 0.875,
@@ -2848,179 +2860,198 @@
     "page": 50,
     "key": "003001",
     "recall": 0.875,
+    "charsim": 0.875,
     "tok_ratio": 0.667
    },
    {
     "page": 51,
     "key": "003010",
     "recall": 0.938,
+    "charsim": 0.912,
     "tok_ratio": 0.938
    },
    {
     "page": 52,
     "key": "003016",
     "recall": 0.909,
+    "charsim": 0.92,
     "tok_ratio": 1.091
    },
    {
     "page": 53,
     "key": "003024",
     "recall": 0.867,
+    "charsim": 0.898,
     "tok_ratio": 1.0
    },
    {
     "page": 54,
     "key": "003031",
     "recall": 0.929,
+    "charsim": 0.945,
     "tok_ratio": 1.0
    },
    {
     "page": 55,
     "key": "003039",
     "recall": 0.95,
+    "charsim": 0.923,
     "tok_ratio": 1.0
    },
    {
     "page": 56,
     "key": "003047",
     "recall": 0.87,
+    "charsim": 0.937,
     "tok_ratio": 1.043
    },
    {
     "page": 57,
     "key": "003054",
     "recall": 1.0,
+    "charsim": 0.935,
     "tok_ratio": 1.167
    },
    {
     "page": 58,
     "key": "003063",
     "recall": 1.0,
+    "charsim": 0.933,
     "tok_ratio": 1.167
    },
    {
     "page": 59,
     "key": "003072",
     "recall": 0.824,
+    "charsim": 0.928,
     "tok_ratio": 1.0
    },
    {
     "page": 60,
     "key": "003079",
     "recall": 0.893,
+    "charsim": 0.905,
     "tok_ratio": 1.143
    },
    {
     "page": 61,
     "key": "003084",
     "recall": 0.862,
+    "charsim": 0.888,
     "tok_ratio": 1.034
    },
    {
     "page": 62,
     "key": "003093",
     "recall": 0.75,
+    "charsim": 0.868,
     "tok_ratio": 1.042
    },
    {
     "page": 63,
     "key": "003102",
     "recall": 0.833,
+    "charsim": 0.824,
     "tok_ratio": 1.083
    },
    {
     "page": 64,
     "key": "003110",
     "recall": 0.957,
+    "charsim": 0.942,
     "tok_ratio": 1.043
    },
    {
     "page": 65,
     "key": "003116",
     "recall": 0.5,
-    "tok_ratio": 0.944,
-    "window_confirmed": false
+    "charsim": 0.819,
+    "tok_ratio": 0.944
    },
    {
     "page": 66,
     "key": "003123",
     "recall": 1.0,
+    "charsim": 0.946,
     "tok_ratio": 1.0
    },
    {
     "page": 67,
     "key": "003134",
     "recall": 1.0,
+    "charsim": 0.963,
     "tok_ratio": 1.0
    },
    {
     "page": 68,
     "key": "003141",
     "recall": 1.0,
+    "charsim": 0.941,
     "tok_ratio": 1.167
    },
    {
     "page": 69,
     "key": "003149",
     "recall": 1.0,
+    "charsim": 0.908,
     "tok_ratio": 1.0
    },
    {
     "page": 70,
     "key": "003154",
     "recall": 0.773,
+    "charsim": 0.9,
     "tok_ratio": 1.053
    },
    {
     "page": 71,
     "key": "003159",
     "recall": 0.8,
+    "charsim": 0.899,
     "tok_ratio": 1.0
    },
    {
     "page": 72,
     "key": "003166",
     "recall": 0.778,
+    "charsim": 0.945,
     "tok_ratio": 1.111
    },
    {
     "page": 73,
     "key": "003175",
     "recall": 0.727,
+    "charsim": 0.893,
     "tok_ratio": 1.091
    },
    {
     "page": 74,
     "key": "003182",
     "recall": 0.889,
+    "charsim": 1.0,
     "tok_ratio": 0.889
    },
    {
     "page": 75,
     "key": "003187",
     "recall": 0.857,
+    "charsim": 0.896,
     "tok_ratio": 1.048
    },
    {
     "page": 76,
     "key": "003196",
     "recall": 0.857,
+    "charsim": 0.929,
     "tok_ratio": 0.857
    }
   ],
-  "flags": [
-   {
-    "page": 65,
-    "key": "003116",
-    "recall": 0.5,
-    "tok_ratio": 0.944,
-    "window_confirmed": false
-   }
-  ]
+  "flags": []
  },
  "blocked": [],
  "long_ratio_review": [
   "003001",
   "003017"
- ]
+ ],
+ "long_ratio_block": []
 }

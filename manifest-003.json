@@ -174,37 +174,38 @@
    "key": "003001",
    "kind": "ayah",
    "start": 199.105,
-   "end": 206.96,
-   "dur": 7.855,
-   "lufs": -19.01,
-   "tp": -11.36,
+   "end": 206.659,
+   "dur": 7.554,
+   "lufs": -18.99,
+   "tp": -11.39,
    "lra": 0.0,
    "clip": 0,
    "norm_type": "gain",
-   "size": 63573,
+   "size": 61275,
    "cut_db_start": -40.5,
    "cut_db_end": -14.9,
    "asr_coverage": [
     2,
-    1
+    3
    ],
-   "asr": "ألف لامم",
+   "asr": "الف لامم",
    "expected": "الٓمٓ",
    "expected_align": "الف لام ميم",
-   "muqattaa": true
+   "muqattaa": true,
+   "local_fix": true
   },
   {
    "key": "003002",
    "kind": "ayah",
-   "start": 206.96,
+   "start": 206.659,
    "end": 214.06,
-   "dur": 7.1,
-   "lufs": -18.99,
-   "tp": -11.01,
+   "dur": 7.401,
+   "lufs": -19.0,
+   "tp": -10.89,
    "lra": 0.0,
    "clip": 0,
    "norm_type": "gain",
-   "size": 57513,
+   "size": 60021,
    "cut_db_start": -14.9,
    "cut_db_end": -31.5,
    "asr_coverage": [
@@ -212,7 +213,8 @@
     7
    ],
    "asr": "الله لا إله إلا والحي القيوم",
-   "expected": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ"
+   "expected": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ",
+   "local_fix": true
   },
   {
    "key": "003003",
