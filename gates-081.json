@@ -218,7 +218,7 @@
  "sims": [
   {
    "key": "081000",
-   "self": 0.75,
+   "self": 0.974,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
@@ -227,7 +227,7 @@
    "key": "081001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.333,
+   "next": 0.667,
    "flag": false
   },
   {
@@ -255,7 +255,7 @@
    "key": "081005",
    "self": 1.0,
    "prev": 0.333,
-   "next": 0.667,
+   "next": 0.333,
    "flag": false
   },
   {
@@ -268,7 +268,7 @@
   {
    "key": "081007",
    "self": 1.0,
-   "prev": 0.333,
+   "prev": 0.667,
    "next": 0.333,
    "flag": false
   },
@@ -281,7 +281,7 @@
   },
   {
    "key": "081009",
-   "self": 0.762,
+   "self": 0.727,
    "prev": 0.333,
    "next": 0.333,
    "flag": false
@@ -296,7 +296,7 @@
   {
    "key": "081011",
    "self": 1.0,
-   "prev": 0.667,
+   "prev": 0.333,
    "next": 0.333,
    "flag": false
   },
@@ -358,7 +358,7 @@
   },
   {
    "key": "081020",
-   "self": 0.778,
+   "self": 0.718,
    "prev": 0.0,
    "next": 0.333,
    "flag": false
@@ -386,15 +386,15 @@
   },
   {
    "key": "081024",
-   "self": 0.914,
+   "self": 0.909,
    "prev": 0.0,
    "next": 0.2,
    "flag": false
   },
   {
    "key": "081025",
-   "self": 0.889,
-   "prev": 0.2,
+   "self": 1.0,
+   "prev": 0.4,
    "next": 0.0,
    "flag": false
   },
@@ -430,19 +430,12 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 142.981,
- "dur_sum": 142.981,
- "span_diff": 0.0,
+ "span": 144.195,
+ "dur_sum": 143.92,
+ "span_diff": -0.275,
  "span_tol": 0.8,
  "span_pass": true,
- "page_gaps": [
-  {
-   "page": 586,
-   "span": 143.726,
-   "covered": 142.766,
-   "uncovered": 0.96
-  }
- ],
+ "page_gaps": [],
  "page_tiling_n": 3,
  "cut_db_max": -16.5,
  "bad_cuts": [],
@@ -450,21 +443,16 @@
  "holes": [],
  "overlaps": [],
  "pass": true,
- "shifts": [
-  [
-   "tail",
-   "081001"
-  ]
- ],
+ "shifts": [],
  "shorts": [],
  "pagegate": {
-  "median": 0.667,
+  "median": 1.0,
   "rows": [
    {
     "page": 586,
     "key": "081001",
-    "recall": 0.667,
-    "charsim": 0.88,
+    "recall": 1.0,
+    "charsim": 1.0,
     "tok_ratio": 1.0
    }
   ],
