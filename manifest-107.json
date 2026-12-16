@@ -1,0 +1,192 @@
+{
+ "surah": 107,
+ "pages": [
+  601,
+  602,
+  603
+ ],
+ "total_audio": 300.59,
+ "repaired": [],
+ "page_spans": {
+  "601": [
+   0.0,
+   112.118
+  ],
+  "602": [
+   112.118,
+   201.378
+  ],
+  "603": [
+   201.378,
+   300.591
+  ]
+ },
+ "page_overlaps": {},
+ "widened": [],
+ "files": [
+  {
+   "key": "107000",
+   "kind": "basmalah",
+   "start": 142.41,
+   "end": 145.97,
+   "dur": 3.56,
+   "lufs": -19.01,
+   "tp": -11.17,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 29301,
+   "cut_db_start": -34.3,
+   "cut_db_end": -24.7,
+   "asr_coverage": null,
+   "asr": "بسم الله الرحمن الرحيم"
+  },
+  {
+   "key": "107001",
+   "kind": "ayah",
+   "start": 145.97,
+   "end": 151.83,
+   "dur": 5.86,
+   "lufs": -18.98,
+   "tp": -10.56,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 47691,
+   "cut_db_start": -24.7,
+   "cut_db_end": -21.5,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "أرعيت الذي يكذب بالدين",
+   "expected": "أَرَءَيۡتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ"
+  },
+  {
+   "key": "107002",
+   "kind": "ayah",
+   "start": 151.83,
+   "end": 156.155,
+   "dur": 4.325,
+   "lufs": -19.0,
+   "tp": -10.9,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 35361,
+   "cut_db_start": -21.5,
+   "cut_db_end": -25.5,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "فذلك الذي يدعل يتم",
+   "expected": "فَذَٰلِكَ ٱلَّذِي يَدُعُّ ٱلۡيَتِيمَ"
+  },
+  {
+   "key": "107003",
+   "kind": "ayah",
+   "start": 156.155,
+   "end": 162.23,
+   "dur": 6.075,
+   "lufs": -19.01,
+   "tp": -10.47,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 49363,
+   "cut_db_start": -25.5,
+   "cut_db_end": -22.6,
+   "asr_coverage": [
+    5,
+    5
+   ],
+   "asr": "ولا يحب على طاة من المسكين",
+   "expected": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ"
+  },
+  {
+   "key": "107004",
+   "kind": "ayah",
+   "start": 162.23,
+   "end": 165.99,
+   "dur": 3.76,
+   "lufs": -18.98,
+   "tp": -9.31,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 30764,
+   "cut_db_start": -22.6,
+   "cut_db_end": -19.9,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "فويل للمصدين",
+   "expected": "فَوَيۡلࣱ لِّلۡمُصَلِّينَ"
+  },
+  {
+   "key": "107005",
+   "kind": "ayah",
+   "start": 165.99,
+   "end": 173.13,
+   "dur": 7.14,
+   "lufs": -19.01,
+   "tp": -10.22,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 57931,
+   "cut_db_start": -19.9,
+   "cut_db_end": -18.4,
+   "asr_coverage": [
+    4,
+    5
+   ],
+   "asr": "الذين هموا صلاتهم ساهون",
+   "expected": "ٱلَّذِينَ هُمۡ عَن صَلَاتِهِمۡ سَاهُونَ"
+  },
+  {
+   "key": "107006",
+   "kind": "ayah",
+   "start": 173.13,
+   "end": 177.68,
+   "dur": 4.55,
+   "lufs": -19.02,
+   "tp": -11.56,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 37242,
+   "cut_db_start": -18.4,
+   "cut_db_end": -24.1,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "الذين هموا راءون",
+   "expected": "ٱلَّذِينَ هُمۡ يُرَآءُونَ"
+  },
+  {
+   "key": "107007",
+   "kind": "ayah",
+   "start": 177.68,
+   "end": 181.38,
+   "dur": 3.7,
+   "lufs": -19.0,
+   "tp": -11.58,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 30346,
+   "cut_db_start": -24.1,
+   "cut_db_end": -20.0,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "ويمنعون المعون",
+   "expected": "وَيَمۡنَعُونَ ٱلۡمَاعُونَ"
+  }
+ ]
+}
