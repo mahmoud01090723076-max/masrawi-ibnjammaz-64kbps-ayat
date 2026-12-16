@@ -66,17 +66,17 @@
   },
   {
    "key": "008009",
-   "dur": 15.68,
+   "dur": 15.512,
    "words": 11,
-   "spw": 1.425,
-   "ratio": 1.157
+   "spw": 1.41,
+   "ratio": 1.144
   },
   {
    "key": "008010",
-   "dur": 19.935,
+   "dur": 20.103,
    "words": 18,
-   "spw": 1.107,
-   "ratio": 0.899
+   "spw": 1.117,
+   "ratio": 0.907
   },
   {
    "key": "008011",
@@ -129,17 +129,17 @@
   },
   {
    "key": "008018",
-   "dur": 8.055,
+   "dur": 8.528,
    "words": 6,
-   "spw": 1.343,
-   "ratio": 1.09
+   "spw": 1.421,
+   "ratio": 1.153
   },
   {
    "key": "008019",
-   "dur": 30.03,
+   "dur": 29.557,
    "words": 24,
-   "spw": 1.251,
-   "ratio": 1.015
+   "spw": 1.232,
+   "ratio": 1.0
   },
   {
    "key": "008020",
@@ -1084,7 +1084,15 @@
  "cut_db_max": -17.4,
  "bad_cuts": [],
  "cut_db_min": -44.5,
+ "holes": [],
+ "overlaps": [],
  "pass": true,
+ "shifts": [
+  [
+   "tail",
+   "008012"
+  ]
+ ],
  "shorts": [],
  "pagegate": {
   "median": 0.889,
@@ -1100,8 +1108,8 @@
     "page": 178,
     "key": "008009",
     "recall": 1.0,
-    "charsim": 0.933,
-    "tok_ratio": 1.091
+    "charsim": 0.961,
+    "tok_ratio": 1.0
    },
    {
     "page": 179,
@@ -1163,5 +1171,6 @@
   "flags": []
  },
  "blocked": [],
- "long_ratio_review": []
+ "long_ratio_review": [],
+ "long_ratio_block": []
 }
