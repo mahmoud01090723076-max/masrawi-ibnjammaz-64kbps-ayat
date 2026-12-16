@@ -429,3 +429,125 @@
 {"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:09:52"}
 {"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:10:07"}
 {"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:13:28"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:13:46"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:14:01"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:14:17"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:14:32"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:14:47"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:15:02"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:15:17"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:15:32"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:15:47"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:16:02"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:16:18"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:16:33"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:16:48"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:17:03"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:17:18"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:17:33"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:17:48"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:18:03"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:18:19"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:18:34"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:18:49"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:19:04"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:19:19"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:19:34"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:19:49"}
+{"s": 2, "ev": "build_fail", "out": "/usr/lib/python3.10/subprocess.py\", line 526, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-i', '/downloads/state/out/002/002013.mp3', '-ac', '2', '-ar', '22050', '-f', 's16le', '-']' returned non-zero exit status 183.\n", "ts": "08:20:41"}
+{"ev": "round", "n_done": 0, "left": 859.9, "ts": "08:20:41"}
+{"s": 3, "ev": "pushed", "files": 203, "total": 6348, "remote": "ea3ca263", "ts": "08:21:08"}
+{"ev": "round", "n_done": 1, "left": 876.4, "ts": "08:21:08"}
+{"s": 4, "ev": "pushed", "files": 179, "total": 6348, "remote": "152b037d", "ts": "08:21:14"}
+{"ev": "round", "n_done": 1, "left": 897.4, "ts": "08:21:14"}
+{"s": 5, "ev": "pushed", "files": 123, "total": 6348, "remote": "06de87ff", "ts": "08:21:20"}
+{"ev": "round", "n_done": 1, "left": 897.5, "ts": "08:21:20"}
+{"s": 6, "ev": "pushed", "files": 168, "total": 6348, "remote": "eb6dcd5c", "ts": "08:21:24"}
+{"ev": "round", "n_done": 1, "left": 898.1, "ts": "08:21:24"}
+{"s": 7, "ev": "pushed", "files": 209, "total": 6348, "remote": "ef1f4c0a", "ts": "08:21:29"}
+{"ev": "round", "n_done": 1, "left": 898.1, "ts": "08:21:29"}
+{"s": 8, "ev": "pushed", "files": 78, "total": 6348, "remote": "5cb4cf9d", "ts": "08:21:32"}
+{"ev": "round", "n_done": 1, "left": 898.2, "ts": "08:21:32"}
+{"s": 9, "ev": "pushed", "files": 131, "total": 6348, "remote": "1864080b", "ts": "08:21:36"}
+{"ev": "round", "n_done": 1, "left": 898.0, "ts": "08:21:36"}
+{"s": 11, "ev": "pushed", "files": 126, "total": 6348, "remote": "fded96be", "ts": "08:21:39"}
+{"ev": "round", "n_done": 1, "left": 898.1, "ts": "08:21:39"}
+{"s": 12, "ev": "pushed", "files": 114, "total": 6348, "remote": "b557ea8d", "ts": "08:21:42"}
+{"ev": "round", "n_done": 1, "left": 898.1, "ts": "08:21:42"}
+{"s": 14, "ev": "pushed", "files": 55, "total": 6348, "remote": "66d52fda", "ts": "08:21:53"}
+{"ev": "round", "n_done": 1, "left": 898.1, "ts": "08:21:53"}
+{"s": 16, "ev": "pushed", "files": 131, "total": 6348, "remote": "dd2749f5", "ts": "08:21:56"}
+{"ev": "round", "n_done": 1, "left": 898.2, "ts": "08:21:56"}
+{"s": 17, "ev": "pushed", "files": 114, "total": 6348, "remote": "7547a224", "ts": "08:21:59"}
+{"ev": "round", "n_done": 1, "left": 898.1, "ts": "08:21:59"}
+{"s": 18, "ev": "pushed", "files": 113, "total": 6348, "remote": "19f7392d", "ts": "08:22:02"}
+{"ev": "round", "n_done": 1, "left": 898.3, "ts": "08:22:02"}
+{"s": 19, "ev": "pushed", "files": 101, "total": 6348, "remote": "48adada1", "ts": "08:22:05"}
+{"ev": "round", "n_done": 1, "left": 898.1, "ts": "08:22:05"}
+{"s": 20, "ev": "pushed", "files": 138, "total": 6348, "remote": "a6cda5a7", "ts": "08:22:29"}
+{"ev": "round", "n_done": 1, "left": 897.5, "ts": "08:22:29"}
+{"s": 21, "ev": "pushed", "files": 115, "total": 6348, "remote": "1d40cf68", "ts": "08:22:32"}
+{"ev": "round", "n_done": 1, "left": 897.6, "ts": "08:22:32"}
+{"s": 22, "ev": "pushed", "files": 81, "total": 6348, "remote": "259173bd", "ts": "08:22:35"}
+{"ev": "round", "n_done": 1, "left": 897.5, "ts": "08:22:35"}
+{"s": 23, "ev": "pushed", "files": 121, "total": 6348, "remote": "68e962f3", "ts": "08:22:39"}
+{"ev": "round", "n_done": 1, "left": 897.7, "ts": "08:22:39"}
+{"s": 24, "ev": "pushed", "files": 67, "total": 6348, "remote": "1a9d3956", "ts": "08:22:54"}
+{"ev": "round", "n_done": 1, "left": 897.2, "ts": "08:22:54"}
+{"s": 25, "ev": "pushed", "files": 80, "total": 6348, "remote": "77ee60e0", "ts": "08:22:57"}
+{"ev": "round", "n_done": 1, "left": 897.7, "ts": "08:22:57"}
+{"s": 27, "ev": "pushed", "files": 96, "total": 6348, "remote": "0ed5307a", "ts": "08:23:00"}
+{"ev": "round", "n_done": 1, "left": 897.8, "ts": "08:23:00"}
+{"s": 28, "ev": "pushed", "files": 91, "total": 6348, "remote": "cabc53d8", "ts": "08:23:04"}
+{"ev": "round", "n_done": 1, "left": 897.7, "ts": "08:23:04"}
+{"s": 29, "ev": "pushed", "files": 72, "total": 6348, "remote": "94de79e5", "ts": "08:23:11"}
+{"ev": "round", "n_done": 1, "left": 897.8, "ts": "08:23:11"}
+{"s": 30, "ev": "pushed", "files": 63, "total": 6348, "remote": "35d7b27c", "ts": "08:23:14"}
+{"ev": "round", "n_done": 1, "left": 897.9, "ts": "08:23:14"}
+{"s": 33, "ev": "pushed", "files": 76, "total": 6348, "remote": "47ad362b", "ts": "08:23:22"}
+{"ev": "round", "n_done": 1, "left": 897.5, "ts": "08:23:22"}
+{"s": 34, "ev": "pushed", "files": 57, "total": 6348, "remote": "6e2eba98", "ts": "08:23:25"}
+{"ev": "round", "n_done": 1, "left": 897.7, "ts": "08:23:25"}
+{"s": 36, "ev": "pushed", "files": 86, "total": 6348, "remote": "ec67ab19", "ts": "08:23:28"}
+{"ev": "round", "n_done": 1, "left": 897.8, "ts": "08:23:28"}
+{"s": 37, "ev": "verdict", "pass_": false, "cov": 0.956, "blocked": ["page:037001"], "longrev": ["037017", "037024", "037069", "037117"], "ts": "08:24:47"}
+{"ev": "upgrade_small", "tag": "037-a1", "pages": [446], "ts": "08:24:47"}
+{"s": 2, "ev": "verdict", "pass_": true, "cov": 0.997, "blocked": [], "longrev": ["002001"], "ts": "08:25:28"}
+{"s": 2, "ev": "pushed", "files": 289, "total": 6348, "remote": "bc24b338", "ts": "08:25:33"}
+{"s": 37, "ev": "verdict", "pass_": false, "cov": 0.956, "blocked": ["page:037001"], "longrev": ["037017", "037024", "037069", "037117"], "ts": "08:26:36"}
+{"ev": "round", "n_done": 0, "left": 716.7, "ts": "08:26:36"}
+{"s": 38, "ev": "pushed", "files": 91, "total": 6348, "remote": "e3ec86dc", "ts": "08:26:39"}
+{"ev": "round", "n_done": 1, "left": 897.7, "ts": "08:26:39"}
+{"s": 37, "ev": "verdict", "pass_": false, "cov": 0.956, "blocked": ["page:037001"], "longrev": ["037017", "037024", "037069", "037117"], "ts": "08:26:46"}
+{"ev": "round", "n_done": 1, "left": 398.3, "ts": "08:26:46"}
+{"s": 39, "ev": "pushed", "files": 78, "total": 6348, "remote": "9008fe02", "ts": "08:26:56"}
+{"ev": "round", "n_done": 1, "left": 897.3, "ts": "08:26:56"}
+{"s": 40, "ev": "pushed", "files": 88, "total": 6348, "remote": "af380cad", "ts": "08:26:59"}
+{"ev": "round", "n_done": 1, "left": 897.8, "ts": "08:26:59"}
+{"s": 41, "ev": "pushed", "files": 57, "total": 6348, "remote": "a3a58d24", "ts": "08:27:02"}
+{"ev": "round", "n_done": 1, "left": 897.8, "ts": "08:27:02"}
+{"s": 42, "ev": "pushed", "files": 56, "total": 6348, "remote": "d4e1116c", "ts": "08:27:05"}
+{"ev": "round", "n_done": 1, "left": 897.7, "ts": "08:27:05"}
+{"s": 37, "ev": "verdict", "pass_": false, "cov": 0.956, "blocked": ["page:037001"], "longrev": ["037017", "037024", "037069", "037117"], "ts": "08:27:43"}
+{"ev": "round", "n_done": 0, "left": 758.1, "ts": "08:27:43"}
+{"s": 37, "ev": "pushed", "files": 185, "total": 6348, "remote": "5f01f61c", "ts": "08:27:50"}
+{"ev": "round", "n_done": 1, "left": 37.8, "ts": "08:27:50"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:27:58"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:28:13"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:28:28"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:28:43"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:28:59"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:29:14"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:29:29"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:29:44"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:29:59"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:30:14"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:30:29"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:30:45"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:31:00"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:31:15"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:31:30"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:31:45"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:32:00"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:32:15"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:37:54"}
