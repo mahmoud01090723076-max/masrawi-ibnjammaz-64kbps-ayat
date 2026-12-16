@@ -1415,7 +1415,7 @@
  "sims": [
   {
    "key": "003000",
-   "self": 0.727,
+   "self": 0.833,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
@@ -2824,9 +2824,9 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 4818.145,
- "dur_sum": 4818.145,
- "span_diff": -0.0,
+ "span": 4818.735,
+ "dur_sum": 4818.59,
+ "span_diff": -0.145,
  "span_tol": 5.246,
  "span_pass": true,
  "page_gaps": [],
