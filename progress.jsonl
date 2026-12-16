@@ -35,3 +35,10 @@
 {"s": 9, "ev": "pushed", "files": 131, "total": 1371, "remote": "7573545e", "ts": "05:31:52"}
 {"s": 10, "ev": "verdict", "pass_": true, "cov": 0.991, "blocked": [], "longrev": ["010001"], "ts": "05:34:22"}
 {"s": 10, "ev": "pushed", "files": 112, "total": 1481, "remote": "596aef50", "ts": "05:34:29"}
+{"s": 11, "ev": "verdict", "pass_": true, "cov": 0.992, "blocked": [], "longrev": ["011082"], "ts": "05:37:00"}
+{"s": 11, "ev": "pushed", "files": 126, "total": 1605, "remote": "dc79717d", "ts": "05:37:08"}
+{"s": 12, "ev": "verdict", "pass_": true, "cov": 0.982, "blocked": [], "longrev": ["012001", "012016"], "ts": "05:39:32"}
+{"s": 12, "ev": "pushed", "files": 114, "total": 1717, "remote": "8589baa9", "ts": "05:39:39"}
+{"s": 13, "ev": "verdict", "pass_": true, "cov": 1.0, "blocked": [], "longrev": [], "ts": "05:40:49"}
+{"s": 13, "ev": "pushed", "files": 46, "total": 1761, "remote": "dac3742a", "ts": "05:40:54"}
+{"ev": "round", "n_done": 5, "left": -43.6, "ts": "05:40:54"}
