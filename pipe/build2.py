@@ -196,10 +196,17 @@ def main():
         first_w = q.A[ayahs[0]]
         pairs = []
         gi = 0
+        import bisect as _bs
+        _wk = sorted(wmap)
+        def _wnear(w, default):
+            i = _bs.bisect_left(_wk, w)
+            return wmap[_wk[i]] if i < len(_wk) else default
         for p in pages:
             e0, e1 = q.page_words(p)
-            a0 = wmap.get(e0, 0)
-            a1 = wmap.get(e1, len(exp))
+            a0 = wmap.get(e0)
+            if a0 is None: a0 = _wnear(e0, 0)
+            a1 = wmap.get(e1)
+            if a1 is None: a1 = _wnear(e1, len(exp))
             chunk_exp = exp[a0:a1]
             chunk_got = [w["norm"] for w in streams[p]["words"]]
             if chunk_exp and chunk_got:
