@@ -12,7 +12,7 @@ a=ap.parse_args()
 aud=json.load(open(a.list)); q=Quran()
 items=[(x['page'],x) for x in aud]
 done=json.load(open(a.done)) if os.path.exists(a.done) else {}
-m=WhisperModel('base',device='cpu',compute_type='int8',cpu_threads=1,download_root='/tmp/models')
+m=WhisperModel('base',device='cpu',compute_type='int8',cpu_threads=1,download_root='/downloads/models')
 def m2(x,y): return difflib.SequenceMatcher(None,x,y).ratio()>=0.7
 for i in range(a.a,min(a.b,len(items))):
     p,w=items[i]; k='%d:%.2f'%(p,w['t0'])

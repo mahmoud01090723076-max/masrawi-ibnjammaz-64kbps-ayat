@@ -14,7 +14,7 @@ items=[]
 for p,ws in sorted(aud.items(), key=lambda x:int(x[0])):
     for w in ws: items.append((int(p),w))
 done=json.load(open(a.done)) if os.path.exists(a.done) else {}
-m=WhisperModel('base',device='cpu',compute_type='int8',cpu_threads=1,download_root='/tmp/models')
+m=WhisperModel('base',device='cpu',compute_type='int8',cpu_threads=1,download_root='/downloads/models')
 def score(exp,got):
     if not exp: return 0.0
     hit=0; j=0

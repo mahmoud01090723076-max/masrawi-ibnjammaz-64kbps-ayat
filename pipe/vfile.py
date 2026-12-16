@@ -49,7 +49,7 @@ if a.first_of_page:
 else:
     keys = [k for k in a.keys.split(',') if k]
 if a.limit: keys = keys[:a.limit]
-m = WhisperModel(a.model, device='cpu', compute_type='int8', cpu_threads=1, download_root='/tmp/models')
+m = WhisperModel(a.model, device='cpu', compute_type='int8', cpu_threads=1, download_root='/downloads/models')
 res = []
 for k in keys:
     f = files.get(k)

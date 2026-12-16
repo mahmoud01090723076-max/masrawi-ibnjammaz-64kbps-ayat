@@ -53,7 +53,7 @@ for p in range(a.a,a.b+1):
         if edb <= a.energy:
             rec['verdict']='silence'; out.append(rec); continue
         if m is None:
-            m=WhisperModel('base',device='cpu',compute_type='int8',cpu_threads=1,download_root='/tmp/models')
+            m=WhisperModel('base',device='cpu',compute_type='int8',cpu_threads=1,download_root='/downloads/models')
         tmp='/tmp/g3_%03d_%d.mp3'%(p,int(t0*10))
         subprocess.run(['ffmpeg','-v','error','-y','-ss','%.3f'%max(0,t0-0.6),'-t','%.3f'%(t1-t0+1.2),
                         '-i','/downloads/jp/jammaz_%03d.mp3'%p,'-ac','1','-ar','16000','-b:a','64k',tmp],check=True)

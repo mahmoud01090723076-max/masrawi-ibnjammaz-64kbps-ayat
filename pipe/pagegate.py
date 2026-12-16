@@ -29,7 +29,7 @@ for f in man['files']:
         if sp[0]<=f['start']<sp[1]:
             if p not in first: first[p]=f
             break
-m=WhisperModel(a.model,device='cpu',compute_type='int8',cpu_threads=1,download_root='/tmp/models')
+m=WhisperModel(a.model,device='cpu',compute_type='int8',cpu_threads=1,download_root='/downloads/models')
 rows=[]
 for p in sorted(first):
     f=first[p]; path=os.path.join(outdir,f['key']+'.mp3')

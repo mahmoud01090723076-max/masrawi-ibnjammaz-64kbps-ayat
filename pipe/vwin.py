@@ -25,7 +25,7 @@ a=ap.parse_args()
 q=Quran(); man=json.load(open(a.manifest)); files={f['key']:f for f in man['files']}
 spans={int(k):v for k,v in man['page_spans'].items()}
 pages=man['pages']
-m=WhisperModel(a.model,device='cpu',compute_type='int8',cpu_threads=1,download_root='/tmp/models')
+m=WhisperModel(a.model,device='cpu',compute_type='int8',cpu_threads=1,download_root='/downloads/models')
 for k in [x for x in a.keys.split(',') if x]:
     f=files.get(k)
     if not f: print(k,'NO_KEY'); continue

@@ -353,7 +353,7 @@ def _gap_model():
     if _GAP_MODEL is None:
         from faster_whisper import WhisperModel
         _GAP_MODEL = WhisperModel("small", device="cpu", compute_type="int8",
-                                  cpu_threads=1, download_root="/tmp/models")
+                                  cpu_threads=1, download_root='/downloads/models')
     return _GAP_MODEL
 
 
