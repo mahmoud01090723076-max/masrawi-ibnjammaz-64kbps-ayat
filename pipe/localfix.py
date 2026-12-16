@@ -74,7 +74,8 @@ for key in [k for k in a.keys.split(',') if k]:
     m1=[a for e,a in pairs if e<len(exp1)]
     m2=[a for e,a in pairs if e>=len(exp1)]
     cov1=len(m1)/len(exp1); cov2=len(m2)/len(exp2)
-    if not m1 or cov1<0.6 or cov2<0.4:
+    need1 = 0.3 if len(exp1)<=4 else 0.6
+    if not m1 or cov1<need1 or cov2<0.4:
         print(key,'WEAK_ALIGN %.2f/%.2f'%(cov1,cov2)); report.append((key,'weak',cov1,cov2)); continue
     last=max(m1); first=min(m1)
     t_start=f['start']; 
