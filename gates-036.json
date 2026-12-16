@@ -10,17 +10,17 @@
  "ratios": [
   {
    "key": "036001",
-   "dur": 6.7,
+   "dur": 6.445,
    "words": 1,
-   "spw": 6.7,
-   "ratio": 4.916
+   "spw": 6.445,
+   "ratio": 4.729
   },
   {
    "key": "036002",
-   "dur": 2.31,
+   "dur": 2.565,
    "words": 2,
-   "spw": 1.155,
-   "ratio": 0.847
+   "spw": 1.282,
+   "ratio": 0.941
   },
   {
    "key": "036003",
@@ -1093,30 +1093,30 @@
   },
   {
    "key": "036071",
-   "self": 0.917,
+   "self": 1.0,
    "prev": 0.375,
    "next": 0.5,
    "flag": false
   },
   {
    "key": "036072",
-   "self": 0.833,
-   "prev": 0.167,
+   "self": 1.0,
+   "prev": 0.083,
    "next": 0.5,
    "flag": false
   },
   {
    "key": "036073",
    "self": 1.0,
-   "prev": 0.5,
+   "prev": 0.667,
    "next": 0.286,
    "flag": false
   },
   {
    "key": "036074",
    "self": 1.0,
-   "prev": 0.5,
-   "next": 0.286,
+   "prev": 0.333,
+   "next": 0.143,
    "flag": false
   },
   {
@@ -1136,22 +1136,22 @@
   {
    "key": "036077",
    "self": 1.0,
-   "prev": 0.222,
+   "prev": 0.111,
    "next": 0.273,
    "flag": false
   },
   {
    "key": "036078",
-   "self": 0.85,
-   "prev": 0.091,
+   "self": 1.0,
+   "prev": 0.182,
    "next": 0.1,
    "flag": false
   },
   {
    "key": "036079",
-   "self": 0.9,
-   "prev": 0.182,
-   "next": 0.182,
+   "self": 0.959,
+   "prev": 0.091,
+   "next": 0.091,
    "flag": false
   },
   {
@@ -1163,21 +1163,21 @@
   },
   {
    "key": "036081",
-   "self": 0.94,
-   "prev": 0.091,
-   "next": 0.2,
+   "self": 1.0,
+   "prev": 0.273,
+   "next": 0.3,
    "flag": false
   },
   {
    "key": "036082",
-   "self": 0.7,
-   "prev": 0.143,
+   "self": 0.9,
+   "prev": 0.286,
    "next": 0.25,
    "flag": false
   },
   {
    "key": "036083",
-   "self": 0.875,
+   "self": 0.772,
    "prev": 0.2,
    "next": 0.0,
    "flag": false
@@ -1206,7 +1206,12 @@
  "holes": [],
  "overlaps": [],
  "pass": true,
- "shifts": [],
+ "shifts": [
+  [
+   "lead",
+   "036083"
+  ]
+ ],
  "shorts": [
   {
    "key": "036027",
@@ -1218,7 +1223,7 @@
   }
  ],
  "pagegate": {
-  "median": 0.75,
+  "median": 0.833,
   "rows": [
    {
     "page": 440,
@@ -1258,8 +1263,8 @@
    {
     "page": 445,
     "key": "036072",
-    "recall": 0.667,
-    "charsim": 0.806,
+    "recall": 0.833,
+    "charsim": 0.925,
     "tok_ratio": 1.167
    }
   ],

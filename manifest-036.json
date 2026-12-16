@@ -69,37 +69,38 @@
    "key": "036001",
    "kind": "ayah",
    "start": 224.99,
-   "end": 231.69,
-   "dur": 6.7,
-   "lufs": -19.0,
-   "tp": -10.13,
+   "end": 231.435,
+   "dur": 6.445,
+   "lufs": -18.98,
+   "tp": -10.69,
    "lra": 0.0,
    "clip": 0,
    "norm_type": "gain",
-   "size": 54378,
+   "size": 52288,
    "cut_db_start": -24.5,
    "cut_db_end": -52.7,
    "asr_coverage": [
     2,
-    1
+    2
    ],
    "asr": "يا كسيب",
    "expected": "يسٓ",
    "expected_align": "يا سين",
-   "muqattaa": true
+   "muqattaa": true,
+   "local_fix": true
   },
   {
    "key": "036002",
    "kind": "ayah",
-   "start": 231.69,
+   "start": 231.435,
    "end": 234.0,
-   "dur": 2.31,
-   "lufs": -19.02,
-   "tp": -11.44,
+   "dur": 2.565,
+   "lufs": -18.98,
+   "tp": -10.85,
    "lra": 0.0,
    "clip": 0,
    "norm_type": "gain",
-   "size": 19270,
+   "size": 21359,
    "cut_db_start": -52.7,
    "cut_db_end": -31.7,
    "asr_coverage": [
@@ -107,7 +108,8 @@
     2
    ],
    "asr": "والكرآن الحكيم",
-   "expected": "وَٱلۡقُرۡءَانِ ٱلۡحَكِيمِ"
+   "expected": "وَٱلۡقُرۡءَانِ ٱلۡحَكِيمِ",
+   "local_fix": true
   },
   {
    "key": "036003",
