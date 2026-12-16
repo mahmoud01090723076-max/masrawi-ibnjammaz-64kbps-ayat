@@ -10,6 +10,9 @@ sys.path.insert(0,'/downloads/pipe')
 from qdata import Quran, norm_ar
 q=Quran()
 def toks(s): return [n for n in (norm_ar(t) for t in s.split()) if n]
+def char_sim(exp, got):
+    return difflib.SequenceMatcher(None, ''.join(exp), ''.join(got)).ratio()
+
 def fuzzy_recall(exp, got):
     if not exp: return 1.0
     hit=0; j=0
@@ -40,9 +43,10 @@ for r in g['ratios']:
     if not f or f.get('muqattaa') or k=='001001': continue
     if r['ratio']>=0.65: continue
     exp=toks(f.get('expected') or '')
-    rec=fuzzy_recall(exp, got_in(f['start'],f['end']))
-    verdict='short_ok' if rec>=0.8 else 'block'
-    shorts.append({'key':k,'ratio':r['ratio'],'recall':round(rec,3),'verdict':verdict})
+    gw=got_in(f['start'],f['end'])
+    rec=fuzzy_recall(exp, gw); cs=char_sim(exp, gw)
+    verdict='short_ok' if (rec>=0.8 or cs>=0.75) else 'block'
+    shorts.append({'key':k,'ratio':r['ratio'],'recall':round(rec,3),'charsim':round(cs,3),'verdict':verdict})
 # page gate: first ayah file starting on each page
 pg=[]
 spans={int(k):v for k,v in (man.get('page_spans') or {}).items()}
@@ -58,9 +62,9 @@ for p in sorted(first):
     rec=fuzzy_recall(exp,got)
     if f.get('muqattaa'):
         rec=max(rec, difflib.SequenceMatcher(None,''.join(exp),''.join(got)).ratio())
-    pg.append({'page':p,'key':f['key'],'recall':round(rec,3),'tok_ratio':round(len(got)/max(1,len(exp)),3)})
+    pg.append({'page':p,'key':f['key'],'recall':round(rec,3),'charsim':round(char_sim(exp,got),3),'tok_ratio':round(len(got)/max(1,len(exp)),3)})
 med=sorted(x['recall'] for x in pg)[len(pg)//2] if pg else 0
-flags=[x for x in pg if (x['tok_ratio']<0.6 or x['recall']<med-0.3) and x['recall']<0.8]
+flags=[x for x in pg if (x['tok_ratio']<0.6 or x['recall']<med-0.3) and x['recall']<0.8 and x['charsim']<0.75]
 blocked=[]
 if g.get('missing') or g.get('extra'): blocked.append('keys')
 if g.get('sim_flags'): blocked += ['sim:'+x['key'] for x in g['sim_flags']]

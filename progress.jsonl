@@ -12,3 +12,11 @@
 {"s": 2, "ev": "pushed", "files": 289, "total": 294, "remote": "a5c6e3d4", "ts": "04:36:52"}
 {"s": 3, "ev": "build_fail", "out": "TIMEOUT", "ts": "04:37:31"}
 {"ev": "round", "done": [2], "left": 5.0, "ts": "04:37:31"}
+{"s": 3, "ev": "verdict", "pass_": true, "cov": 0.99, "blocked": [], "longrev": ["003001", "003017"], "ts": "04:49:56"}
+{"s": 3, "ev": "pushed", "files": 203, "total": 495, "remote": "0ead2b13", "ts": "04:50:09"}
+{"s": 4, "ev": "verdict", "pass_": true, "cov": 0.983, "blocked": [], "longrev": ["004023", "004044", "004068"], "ts": "04:55:54"}
+{"s": 4, "ev": "pushed", "files": 179, "total": 672, "remote": "a2063cff", "ts": "04:56:08"}
+{"s": 5, "ev": "verdict", "pass_": false, "cov": 0.983, "blocked": ["short:005077", "short:005083"], "longrev": [], "ts": "05:00:08"}
+{"ev": "upgrade_small", "tag": "005-a1", "pages": [120, 121], "ts": "05:00:08"}
+{"s": 5, "ev": "build_fail", "out": "TIMEOUT", "ts": "05:03:52"}
+{"ev": "round", "n_done": 2, "left": -164.1, "ts": "05:03:52"}
