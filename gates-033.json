@@ -4,7 +4,7 @@
  "expected_keys": 74,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.986,
+ "coverage_pct": 0.973,
  "coverage_pass": true,
  "median_spw": 1.592,
  "ratios": [
@@ -115,24 +115,24 @@
   },
   {
    "key": "033016",
-   "dur": 17.765,
+   "dur": 14.98,
    "words": 15,
-   "spw": 1.184,
-   "ratio": 0.744
+   "spw": 0.999,
+   "ratio": 0.628
   },
   {
    "key": "033017",
-   "dur": 28.38,
+   "dur": 30.305,
    "words": 24,
-   "spw": 1.182,
-   "ratio": 0.742
+   "spw": 1.263,
+   "ratio": 0.793
   },
   {
    "key": "033018",
-   "dur": 23.015,
+   "dur": 23.875,
    "words": 14,
-   "spw": 1.644,
-   "ratio": 1.033
+   "spw": 1.705,
+   "ratio": 1.071
   },
   {
    "key": "033019",
@@ -638,15 +638,15 @@
   },
   {
    "key": "033016",
-   "self": 0.857,
+   "self": 0.804,
    "prev": 0.385,
-   "next": 0.25,
+   "next": 0.208,
    "flag": false
   },
   {
    "key": "033017",
-   "self": 0.864,
-   "prev": 0.4,
+   "self": 0.875,
+   "prev": 0.467,
    "next": 0.429,
    "flag": false
   },
@@ -1062,10 +1062,24 @@
  "shifts": [
   [
    "tail",
+   "033016"
+  ],
+  [
+   "tail",
    "033050"
   ]
  ],
- "shorts": [],
+ "shorts": [
+  {
+   "key": "033016",
+   "ratio": 0.628,
+   "recall": 0.667,
+   "charsim": 0.804,
+   "lead_ok": false,
+   "verdict": "short_ok",
+   "master_note": "first word not before the cut"
+  }
+ ],
  "pagegate": {
   "median": 0.857,
   "rows": [
@@ -1086,8 +1100,8 @@
    {
     "page": 420,
     "key": "033017",
-    "recall": 0.667,
-    "charsim": 0.848,
+    "recall": 0.792,
+    "charsim": 0.85,
     "tok_ratio": 1.083
    },
    {
@@ -1108,7 +1122,7 @@
     "page": 423,
     "key": "033037",
     "recall": 0.75,
-    "charsim": 0.451,
+    "charsim": 0.835,
     "tok_ratio": 1.146
    },
    {
