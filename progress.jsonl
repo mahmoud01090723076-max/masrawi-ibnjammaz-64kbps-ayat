@@ -561,3 +561,16 @@
 {"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:39:59"}
 {"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:40:15"}
 {"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:48:32"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:48:52"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:49:07"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:49:22"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:49:37"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:49:52"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:50:07"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:50:22"}
+{"ev": "round", "n_done": 0, "left": 800.0, "ts": "08:50:38"}
+{"s": 3, "ev": "pushed", "files": 203, "total": 6348, "remote": "cce19f5d", "ts": "09:14:58"}
+{"ev": "round", "n_done": 1, "left": 10.7, "ts": "09:14:58"}
+{"s": 81, "ev": "pushed", "files": 32, "total": 6348, "remote": "ea307ac5", "ts": "09:18:29"}
+{"ev": "round", "n_done": 1, "left": 56.1, "ts": "09:18:29"}
+{"ev": "round", "n_done": 0, "left": 798.6, "ts": "09:24:31"}
