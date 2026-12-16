@@ -1,0 +1,425 @@
+{
+ "surah": 84,
+ "n_files": 26,
+ "expected_keys": 26,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 0.96,
+ "coverage_pass": true,
+ "median_spw": 1.315,
+ "ratios": [
+  {
+   "key": "084001",
+   "dur": 5.035,
+   "words": 3,
+   "spw": 1.678,
+   "ratio": 1.276
+  },
+  {
+   "key": "084002",
+   "dur": 4.425,
+   "words": 3,
+   "spw": 1.475,
+   "ratio": 1.122
+  },
+  {
+   "key": "084003",
+   "dur": 3.75,
+   "words": 3,
+   "spw": 1.25,
+   "ratio": 0.951
+  },
+  {
+   "key": "084004",
+   "dur": 4.965,
+   "words": 4,
+   "spw": 1.241,
+   "ratio": 0.944
+  },
+  {
+   "key": "084005",
+   "dur": 4.78,
+   "words": 3,
+   "spw": 1.593,
+   "ratio": 1.211
+  },
+  {
+   "key": "084006",
+   "dur": 11.74,
+   "words": 8,
+   "spw": 1.468,
+   "ratio": 1.116
+  },
+  {
+   "key": "084007",
+   "dur": 6.8,
+   "words": 5,
+   "spw": 1.36,
+   "ratio": 1.034
+  },
+  {
+   "key": "084008",
+   "dur": 4.81,
+   "words": 4,
+   "spw": 1.202,
+   "ratio": 0.914
+  },
+  {
+   "key": "084009",
+   "dur": 6.73,
+   "words": 4,
+   "spw": 1.683,
+   "ratio": 1.28
+  },
+  {
+   "key": "084010",
+   "dur": 8.85,
+   "words": 6,
+   "spw": 1.475,
+   "ratio": 1.122
+  },
+  {
+   "key": "084011",
+   "dur": 3.04,
+   "words": 3,
+   "spw": 1.013,
+   "ratio": 0.77
+  },
+  {
+   "key": "084012",
+   "dur": 4.1,
+   "words": 2,
+   "spw": 2.05,
+   "ratio": 1.559
+  },
+  {
+   "key": "084013",
+   "dur": 6.48,
+   "words": 5,
+   "spw": 1.296,
+   "ratio": 0.986
+  },
+  {
+   "key": "084014",
+   "dur": 5.295,
+   "words": 5,
+   "spw": 1.059,
+   "ratio": 0.805
+  },
+  {
+   "key": "084015",
+   "dur": 7.89,
+   "words": 6,
+   "spw": 1.315,
+   "ratio": 1.0
+  },
+  {
+   "key": "084016",
+   "dur": 4.28,
+   "words": 3,
+   "spw": 1.427,
+   "ratio": 1.085
+  },
+  {
+   "key": "084017",
+   "dur": 3.505,
+   "words": 3,
+   "spw": 1.168,
+   "ratio": 0.888
+  },
+  {
+   "key": "084018",
+   "dur": 3.175,
+   "words": 3,
+   "spw": 1.058,
+   "ratio": 0.805
+  },
+  {
+   "key": "084019",
+   "dur": 5.735,
+   "words": 4,
+   "spw": 1.434,
+   "ratio": 1.09
+  },
+  {
+   "key": "084020",
+   "dur": 4.48,
+   "words": 4,
+   "spw": 1.12,
+   "ratio": 0.852
+  },
+  {
+   "key": "084021",
+   "dur": 6.99,
+   "words": 6,
+   "spw": 1.165,
+   "ratio": 0.886
+  },
+  {
+   "key": "084022",
+   "dur": 5.11,
+   "words": 4,
+   "spw": 1.278,
+   "ratio": 0.972
+  },
+  {
+   "key": "084023",
+   "dur": 7.995,
+   "words": 4,
+   "spw": 1.999,
+   "ratio": 1.52
+  },
+  {
+   "key": "084024",
+   "dur": 3.6,
+   "words": 3,
+   "spw": 1.2,
+   "ratio": 0.913
+  },
+  {
+   "key": "084025",
+   "dur": 17.4,
+   "words": 9,
+   "spw": 1.933,
+   "ratio": 1.47
+  }
+ ],
+ "coverage_exceptions": [],
+ "coverage_n": 25,
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "084000",
+   "self": 0.974,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084001",
+   "self": 0.8,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084002",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "084003",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084004",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "084005",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084006",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.2,
+   "flag": false
+  },
+  {
+   "key": "084007",
+   "self": 0.773,
+   "prev": 0.125,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084008",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084009",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "084010",
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "084011",
+   "self": 1.0,
+   "prev": 0.167,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084012",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084013",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.4,
+   "flag": false
+  },
+  {
+   "key": "084014",
+   "self": 0.923,
+   "prev": 0.2,
+   "next": 0.167,
+   "flag": false
+  },
+  {
+   "key": "084015",
+   "self": 0.833,
+   "prev": 0.4,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "084016",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084017",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "084018",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084019",
+   "self": 0.909,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084020",
+   "self": 0.897,
+   "prev": 0.0,
+   "next": 0.167,
+   "flag": false
+  },
+  {
+   "key": "084021",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084022",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "084023",
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "084024",
+   "self": 0.75,
+   "prev": 0.25,
+   "next": 0.111,
+   "flag": false
+  },
+  {
+   "key": "084025",
+   "self": 0.556,
+   "prev": 0.333,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "low_coverage": [
+  "084025"
+ ],
+ "bad_size": [],
+ "span": 155.46,
+ "dur_sum": 155.46,
+ "span_diff": -0.0,
+ "span_tol": 0.696,
+ "span_pass": true,
+ "page_gaps": [
+  {
+   "page": 589,
+   "span": 162.064,
+   "covered": 149.505,
+   "uncovered": 12.559
+  },
+  {
+   "page": 590,
+   "span": 150.857,
+   "covered": 5.955,
+   "uncovered": 144.902
+  }
+ ],
+ "page_tiling_n": 4,
+ "cut_db_max": -16.4,
+ "bad_cuts": [],
+ "cut_db_min": -48.5,
+ "holes": [],
+ "overlaps": [],
+ "pass": true,
+ "shifts": [],
+ "shorts": [],
+ "pagegate": {
+  "median": 0.667,
+  "rows": [
+   {
+    "page": 589,
+    "key": "084001",
+    "recall": 0.667,
+    "charsim": 0.8,
+    "tok_ratio": 1.0
+   }
+  ],
+  "flags": []
+ },
+ "blocked": [],
+ "long_ratio_review": [
+  "084012"
+ ],
+ "long_ratio_block": []
+}
