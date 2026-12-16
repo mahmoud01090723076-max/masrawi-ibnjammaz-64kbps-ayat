@@ -222,3 +222,29 @@
 {"s": 84, "ev": "verdict", "pass_": false, "cov": 0.88, "blocked": ["sim:084025", "short:084025", "page:084025"], "longrev": ["084012", "084024"], "ts": "07:06:01"}
 {"s": 84, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["sim:084025", "short:084025", "page:084025"], "ts": "07:07:03"}
 {"ev": "round", "n_done": 24, "left": -84.2, "ts": "07:07:03"}
+{"s": 37, "ev": "verdict", "pass_": false, "cov": 0.929, "blocked": ["short:037041"], "longrev": ["037001", "037017", "037040", "037175"], "ts": "07:08:36"}
+{"s": 37, "ev": "verdict_after_localfix", "pass_": true, "blocked": [], "ts": "07:08:53"}
+{"s": 37, "ev": "pushed", "files": 185, "total": 5550, "remote": "a2641aa8", "ts": "07:08:57"}
+{"s": 47, "ev": "verdict", "pass_": false, "cov": 1.0, "blocked": ["page:047013"], "longrev": [], "ts": "07:09:42"}
+{"s": 55, "ev": "verdict", "pass_": false, "cov": 0.882, "blocked": ["keys", "sim:055068", "short:055067", "short:055068"], "longrev": ["055001", "055018", "055064", "055069"], "ts": "07:10:46"}
+{"s": 55, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["keys"], "ts": "07:11:00"}
+{"s": 56, "ev": "verdict", "pass_": false, "cov": 0.927, "blocked": ["keys"], "longrev": ["056010", "056034", "056036", "056038"], "ts": "07:11:57"}
+{"s": 69, "ev": "build_fail", "out": "l last):\n  File \"/downloads/pipe/build2.py\", line 346, in <module>\n    if __name__ == \"__main__\": main()\n  File \"/downloads/pipe/build2.py\", line 317, in main\n    if len(seg) < SR//5: raise RuntimeError(\"short segment %s %.3f-%.3f\" % (key, t0, t1))\nRuntimeError: short segment 069001 360.815-360.835\n", "ts": "07:12:03"}
+{"s": 74, "ev": "verdict", "pass_": false, "cov": 0.929, "blocked": ["keys", "short:074017", "short:074026", "short:074029"], "longrev": ["074001"], "ts": "07:12:51"}
+{"s": 74, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["keys"], "ts": "07:13:00"}
+{"s": 79, "ev": "verdict", "pass_": false, "cov": 0.913, "blocked": ["short:079037"], "longrev": ["079001", "079005"], "ts": "07:13:31"}
+{"s": 79, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["short:079037"], "ts": "07:13:50"}
+{"s": 80, "ev": "verdict", "pass_": false, "cov": 0.905, "blocked": ["sim:080042", "short:080042"], "longrev": ["080014", "080033", "080036"], "ts": "07:14:25"}
+{"s": 80, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["sim:080042", "short:080042"], "ts": "07:14:40"}
+{"s": 84, "ev": "verdict", "pass_": true, "cov": 0.96, "blocked": [], "longrev": ["084012"], "ts": "07:14:51"}
+{"s": 84, "ev": "pushed", "files": 28, "total": 5576, "remote": "8b8a16a5", "ts": "07:14:54"}
+{"s": 85, "ev": "verdict", "pass_": true, "cov": 0.909, "blocked": [], "longrev": ["085003"], "ts": "07:15:09"}
+{"s": 85, "ev": "pushed", "files": 25, "total": 5599, "remote": "399c6ccb", "ts": "07:15:11"}
+{"s": 86, "ev": "verdict", "pass_": true, "cov": 1.0, "blocked": [], "longrev": [], "ts": "07:15:23"}
+{"s": 86, "ev": "pushed", "files": 20, "total": 5617, "remote": "b57e5956", "ts": "07:15:25"}
+{"s": 87, "ev": "verdict", "pass_": true, "cov": 1.0, "blocked": [], "longrev": [], "ts": "07:15:33"}
+{"s": 87, "ev": "pushed", "files": 22, "total": 5637, "remote": "c04a27a3", "ts": "07:15:34"}
+{"s": 88, "ev": "verdict", "pass_": false, "cov": 0.692, "blocked": ["sim:088024", "sim:088025", "short:088004", "short:088024", "short:088025", "short:088026"], "longrev": ["088003", "088014", "088016", "088023"], "ts": "07:16:22"}
+{"s": 37, "ev": "pushed", "files": 185, "total": 5637, "remote": "faff7245", "ts": "07:16:48"}
+{"ev": "round", "n_done": 1, "left": 55.4, "ts": "07:16:48"}
+{"s": 88, "ev": "verdict_after_localfix", "pass_": false, "blocked": ["sim:088024", "sim:088025", "short:088024", "short:088025", "short:088026", "page:088024"], "ts": "07:16:49"}
