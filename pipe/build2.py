@@ -281,11 +281,12 @@ def main():
                 try:
                     r = json.loads(line); done[r["key"]] = r
                 except Exception: pass
+        widened = []
         report = {"surah": s, "pages": pages, "total_audio": round(total, 2),
                   "repaired": [q.ayah_key(a) for a in repaired],
                   "page_spans": {str(p): [round(offs[p],3), round(offs[p]+streams[p]["duration"]-ov[p],3)] for p in pages},
 
-                  "page_overlaps": {str(p): round(ov[p],3) for p in pages if ov[p] > 0}, "files": []}
+                  "page_overlaps": {str(p): round(ov[p],3) for p in pages if ov[p] > 0}, "widened": widened, "files": []}
         for k, u in enumerate(units):
             key = u.get("key")
             if key not in keys: continue
@@ -314,7 +315,24 @@ def main():
                 i0 = max(0, min(i0, len(x))); i1 = max(i0, min(i1, len(x)))
                 seg.append(x[i0:i1])
             seg = np.concatenate(seg, axis=0) if seg else np.zeros((0, 2), dtype=np.int16)
-            if len(seg) < SR//5: raise RuntimeError("short segment %s %.3f-%.3f" % (key, t0, t1))
+            if len(seg) < SR//5:
+                # degenerate span (bad ASR word edge): widen to 0.7 s around its middle
+                # instead of aborting the whole surah build.
+                mid = 0.5 * (t0 + t1)
+                t0, t1 = max(0.0, mid - 0.35), min(total, mid + 0.35)
+                seg = []
+                for p in pages:
+                    gs = offs[p]; ge = gs + (streams[p]["duration"] - ov[p])
+                    a, b = max(t0, gs), min(t1, ge)
+                    if b - a <= 0: continue
+                    x = pa.get(p)
+                    i0 = int(round((a - gs + ov[p]) * SR)); i1 = int(round((b - gs + ov[p]) * SR))
+                    i0 = max(0, min(i0, len(x))); i1 = max(i0, min(i1, len(x)))
+                    seg.append(x[i0:i1])
+                seg = np.concatenate(seg, axis=0) if seg else np.zeros((0, 2), dtype=np.int16)
+                if len(seg) < SR//5:
+                    raise RuntimeError("short segment %s %.3f-%.3f" % (key, t0, t1))
+                widened.append({"key": key, "from": round(mid, 3), "to": [round(t0, 3), round(t1, 3)]})
 
             mp3 = os.path.join(args.out, key + ".mp3")
             m = encode_normalized(seg, mp3)
