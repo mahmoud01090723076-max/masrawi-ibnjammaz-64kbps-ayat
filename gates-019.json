@@ -87,17 +87,17 @@
   },
   {
    "key": "019012",
-   "dur": 9.39,
+   "dur": 9.341,
    "words": 7,
-   "spw": 1.341,
-   "ratio": 1.113
+   "spw": 1.334,
+   "ratio": 1.107
   },
   {
    "key": "019013",
-   "dur": 9.2,
+   "dur": 9.249,
    "words": 6,
-   "spw": 1.533,
-   "ratio": 1.272
+   "spw": 1.542,
+   "ratio": 1.28
   },
   {
    "key": "019014",
@@ -458,24 +458,24 @@
   },
   {
    "key": "019065",
-   "dur": 15.175,
+   "dur": 13.908,
    "words": 12,
-   "spw": 1.265,
-   "ratio": 1.05
+   "spw": 1.159,
+   "ratio": 0.962
   },
   {
    "key": "019066",
-   "dur": 9.165,
+   "dur": 10.085,
    "words": 8,
-   "spw": 1.146,
-   "ratio": 0.951
+   "spw": 1.261,
+   "ratio": 1.046
   },
   {
    "key": "019067",
-   "dur": 11.605,
+   "dur": 11.952,
    "words": 10,
-   "spw": 1.161,
-   "ratio": 0.963
+   "spw": 1.195,
+   "ratio": 0.992
   },
   {
    "key": "019068",
@@ -1163,7 +1163,7 @@
   },
   {
    "key": "019066",
-   "self": 0.903,
+   "self": 0.918,
    "prev": 0.083,
    "next": 0.2,
    "flag": false
@@ -1398,7 +1398,7 @@
  "bad_size": [],
  "span": 1196.44,
  "dur_sum": 1196.44,
- "span_diff": -0.0,
+ "span_diff": 0.0,
  "span_tol": 2.594,
  "span_pass": true,
  "page_gaps": [
@@ -1413,7 +1413,10 @@
  "cut_db_max": -17.0,
  "bad_cuts": [],
  "cut_db_min": -64.6,
+ "holes": [],
+ "overlaps": [],
  "pass": true,
+ "shifts": [],
  "shorts": [],
  "pagegate": {
   "median": 0.875,
@@ -1457,7 +1460,7 @@
     "page": 310,
     "key": "019066",
     "recall": 0.625,
-    "charsim": 0.903,
+    "charsim": 0.918,
     "tok_ratio": 1.0
    },
    {
@@ -1482,5 +1485,6 @@
   "019001",
   "019057",
   "019082"
- ]
+ ],
+ "long_ratio_block": []
 }
