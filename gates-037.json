@@ -2696,8 +2696,8 @@
  "reviewed_blocks": [
   {
    "key": "037001",
-   "reason": "pagegate false alarm: master cut of the identical window (page 446, 4.94-9.41) transcribes to صافات صافة; identical length 71521 samples",
-   "at": "07:16"
+   "reason": "pagegate isolated-read artifact: file spans 171.94-176.41, page-ASR words for that window are وصافات 173.90-175.30 + صفة 175.30-176.60",
+   "at": "08:27"
   }
  ]
 }
